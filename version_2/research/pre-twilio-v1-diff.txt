@@ -1,0 +1,57 @@
+﻿diff --git a/version_1/frontend/node_modules/.vite/deps/_metadata.json b/version_1/frontend/node_modules/.vite/deps/_metadata.json
+index f06d25d..906f50a 100644
+--- a/version_1/frontend/node_modules/.vite/deps/_metadata.json
++++ b/version_1/frontend/node_modules/.vite/deps/_metadata.json
+@@ -1,43 +1,43 @@
+ {
+-  "hash": "5e61624a",
+-  "configHash": "b9d5acf2",
++  "hash": "e2f9e681",
++  "configHash": "92f60b62",
+   "lockfileHash": "a0af0fca",
+-  "browserHash": "e1c08d97",
++  "browserHash": "0ec6697a",
+   "optimized": {
+     "react-dom": {
+       "src": "../../react-dom/index.js",
+       "file": "react-dom.js",
+-      "fileHash": "c0f47f18",
++      "fileHash": "65ffd8f2",
+       "needsInterop": true
+     },
+     "react-dom/client": {
+       "src": "../../react-dom/client.js",
+       "file": "react-dom_client.js",
+-      "fileHash": "9706b60d",
++      "fileHash": "eec43e44",
+       "needsInterop": true
+     },
+     "react-router-dom": {
+       "src": "../../react-router-dom/dist/index.mjs",
+       "file": "react-router-dom.js",
+-      "fileHash": "53aff0d8",
++      "fileHash": "58b60a18",
+       "needsInterop": false
+     },
+     "react": {
+       "src": "../../react/index.js",
+       "file": "react.js",
+-      "fileHash": "cb2c025b",
++      "fileHash": "db51a108",
+       "needsInterop": true
+     },
+     "react/jsx-dev-runtime": {
+       "src": "../../react/jsx-dev-runtime.js",
+       "file": "react_jsx-dev-runtime.js",
+-      "fileHash": "2ad415b8",
++      "fileHash": "e53be7b9",
+       "needsInterop": true
+     },
+     "react/jsx-runtime": {
+       "src": "../../react/jsx-runtime.js",
+       "file": "react_jsx-runtime.js",
+-      "fileHash": "40580372",
++      "fileHash": "2052c991",
+       "needsInterop": true
+     }
+   },

@@ -1,0 +1,36 @@
+{
+  "name": "rootkey-manager",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k npm:dev:server npm:dev:web",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "dev:web": "vite --host 127.0.0.1",
+    "dev:server": "node --watch backend/server.mjs",
+    "start": "node backend/server.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "@scure/base": "^1.2.6",
+    "argon2-browser": "^1.18.0",
+    "express": "^5.3.0",
+    "lucide-react": "^0.468.0",
+    "otpauth": "^9.3.6",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^10.0.6",
+    "typescript": "~5.6.2",
+    "vite": "^5.4.11",
+    "vite-plugin-wasm": "^3.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "native_hex": "57c37ee2a37bd1c28fc3f6226ed0e6a2a2485e0493abdb65e4ae6e5150b26efd",
+  "browser": {
+    "hash_hex": "57c37ee2a37bd1c28fc3f6226ed0e6a2a2485e0493abdb65e4ae6e5150b26efd",
+    "encoded": "$argon2id$v=19$m=65536,t=3,p=1$AQIDBAUGBwgJCgsMDQ4PEA$V8N+4qN70cKPw/YibtDmoqJIXgSTq9tl5K5uUVCybv0",
+    "salt_hex": "0102030405060708090a0b0c0d0e0f10"
+  },
+  "match": true
+}

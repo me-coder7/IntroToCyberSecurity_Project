@@ -1,0 +1,21 @@
+{
+  "measurement_run_id": "20261023T211500Z",
+  "measurement_start_utc": "2026-10-23T21:15:00.600460+00:00",
+  "measurement_finish_utc": "2026-10-23T21:27:13.053537+00:00",
+  "source_evaluation": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\evaluation",
+  "raw_measurements_reused": true,
+  "new_benchmarks_executed_for_this_export": false,
+  "source_evidence_sha256": {
+    "raw_results/argon2_measurements.csv": "12963aadf8cc09bd2755082baeac6897dcdfbdf4873c5446564edd7a8f25e901",
+    "processed_results/argon2_statistics.csv": "1912163cdce94ae67995e05183f4cf1f05b0b735885e7d7b2528ab39b4660eed",
+    "raw_results/argon2_cross_runtime_vector.json": "6d9eb5bcb73df9c44321662ecd23149774a874e334f8dd97d0103c2296624175",
+    "environment.json": "2f9f57a05b7b2dba1f8275d1fdb7adb3f71d0250f812c3d56f84c91939caa5b1",
+    "benchmark_config.json": "df5a19e94cfad7999095f01fb90586a942f2b295b6431f464575c13fbcad3b51"
+  },
+  "current_implementation_matches_retained_snapshot": {
+    "V1/backend/app/services/original_password_generator.py": "7859ab3774564359a23014e2e0c6809283604be2c70b8bd30e0b0abbb466a600",
+    "V2/src/crypto.ts": "3dd47a25a204f223e211d54e4dc5c98b64d8d566897a5ac341b3e30146fa6eb4",
+    "V2/public/argon2.wasm": "0c2149886c13e4eae4a6ca25ee71d47423c5c8740a874cf04ff816d1b2c901d7"
+  },
+  "scope": "Argon2id KDF microbenchmark; identical synthetic password and binary salt across runtimes"
+}

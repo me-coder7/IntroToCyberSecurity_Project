@@ -1,0 +1,18 @@
+{
+  "pages": 25,
+  "sections": 9,
+  "figures": 14,
+  "tables": 16,
+  "visual_review": "All 25 page images inspected",
+  "renderer": "Microsoft Word PDF export and bundled Poppler",
+  "files": {
+    "ICS_Password_Manager_Project_Report.docx": {
+      "bytes": 1408552,
+      "sha256": "25230b1d58399d35634a0028beac4d13c607149c82758ea8acc548ab990304ba"
+    },
+    "ICS_Password_Manager_Project_Report.pdf": {
+      "bytes": 1460630,
+      "sha256": "73052552f86a44fe68b47fdf2669253150e5543ef25086a2219a1d4d12e14160"
+    }
+  }
+}

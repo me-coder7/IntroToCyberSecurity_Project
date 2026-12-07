@@ -1,0 +1,123 @@
+{
+  "docx": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\report\\output\\ICS_Password_Manager_Project_Report.docx",
+  "planned_pages": [
+    "Title and project team",
+    "Contents and notation",
+    "1 Introduction",
+    "2 Existing article and algorithm",
+    "2 Existing workflow and applications",
+    "3 Existing implementation",
+    "3 Existing screenshots",
+    "4 Challenges and limitations",
+    "5 Proposed design",
+    "5 Setup login and account workflow",
+    "5 Password and reset workflow",
+    "5 Workflow scope and implementation status",
+    "6 Proposed implementation",
+    "6 Experimental setup and storage design",
+    "6 Proposed screenshots access and generation",
+    "6 Proposed screenshots security and recovery",
+    "6 Vault and authenticator screenshots",
+    "7 Evaluation setup and operation results",
+    "7 Session performance",
+    "7 Functional and attacker comparison",
+    "7 Authentication and storage security",
+    "7 Password quality and invariance",
+    "8 Conclusion",
+    "9 References",
+    "9 References continued"
+  ],
+  "figure_count": 14,
+  "figures": [
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\paper-workflow.png",
+      "caption": "Paper approach workflow showing registration, per-account salt and on-demand generation. Adapted from the project presentation and article. [1, 11]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\paper-prototype-excerpt.png",
+      "caption": "Published Python prototype reproduced from Figure 2 of the article. This is the authors' prototype, not the local Version 1 interface. [1]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\revised_20261024\\assets\\v1-registration.png",
+      "caption": "Local Version 1 registration page. OTP delivery uses the development terminal provider. Synthetic demonstration. [7, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\revised_20261024\\assets\\v1-generation.png",
+      "caption": "Local Version 1 account workspace after generation. The password is masked, and the Master Password must be supplied again for another operation. [7, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\setup-login.png",
+      "caption": "Root creation and normal login in the implemented browser-local design. Encrypted root wrappers and browser key material persist in IndexedDB. [8, 11]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\recovery-generation.png",
+      "caption": "Implemented recovery and website-password derivation. Recovery re-encrypts the same root and requires the existing recovery ciphertext. [8]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\01-sign-in.png",
+      "caption": "Version 2 sign-in interface. The MP is processed locally to unlock the existing vault. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\02-add-account-detail.png",
+      "caption": "Account-creation dialog detail showing domain, username and password policy. Generate is required before saving. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\04-security-detail.png",
+      "caption": "Security settings detail showing enabled TOTP and the browser device registration. The TOTP check supplies no encryption material. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\05-recovery-form.png",
+      "caption": "Recovery form using a recovery code and new MP. Existing encrypted vault data are required to recover the same root. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\06-dashboard.png",
+      "caption": "Improved vault with synthetic website accounts and root-key status. This capture illustrates the interface, not measured security strength. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\screenshots\\03-totp-setup-detail.png",
+      "caption": "Optional authenticator enrollment. The retained report capture hides the QR and setup secret; these values must remain private. [8, 20]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\evaluation\\figures\\04_v1_v2_operation_latency.png",
+      "caption": "Operation latency using the recorded native and browser runtimes. Logarithmic axis; error bars show sample SD. [9]"
+    },
+    {
+      "file": "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\evaluation\\figures\\05_session_password_count_vs_total_time.png",
+      "caption": "Session cost for directly measured batches. Version 2 includes one initial unlock in every batch; bars indicate sample SD. [9]"
+    }
+  ],
+  "table_count": 16,
+  "tables": [
+    "Project team",
+    "Key terms and notation",
+    "Baseline cryptographic configuration",
+    "Local Version 1 implementation stack",
+    "Challenges in the existing approach",
+    "Presentation workflows and verified implementation",
+    "Code evidence for the implemented behavior",
+    "Persistence and trust boundaries",
+    "Measured operation latency in milliseconds",
+    "Directly measured batch latency including one Version 2 unlock",
+    "Observed functional comparison",
+    "What additional attacker material enables",
+    "TOTP observations including security expectation failures",
+    "Authenticated encryption tamper checks",
+    "Output length alphabet and character class presence",
+    "Correctness and continuity checks"
+  ],
+  "main_section_count": 9,
+  "names": [
+    [
+      "P Mohan Sai Praneeth",
+      "S20240010179"
+    ],
+    [
+      "T Chaitanya Naga Sai Pavan",
+      "S20240010237"
+    ],
+    [
+      "K Srujan",
+      "S20240010116"
+    ]
+  ]
+}

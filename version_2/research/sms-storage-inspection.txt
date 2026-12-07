@@ -1,0 +1,61 @@
+﻿
+USERS (2 records)
+  id                           SCHEMA PRESENT; 2 populated
+  handle                       SCHEMA PRESENT; 2 populated
+  auth_salt                    SCHEMA PRESENT; 2 populated
+  prf_salt                     SCHEMA PRESENT; 2 populated
+  mode                         SCHEMA PRESENT; 2 populated
+  crypto_version               SCHEMA PRESENT; 2 populated
+  encrypted_root_key           SCHEMA PRESENT; 2 populated
+  root_nonce                   SCHEMA PRESENT; 2 populated
+  recovery_encrypted_root      SCHEMA PRESENT; 2 populated
+  recovery_nonce               SCHEMA PRESENT; 2 populated
+  recovery_crypto_version      SCHEMA PRESENT; 2 populated
+  auth_public_key              SCHEMA PRESENT; 2 populated
+  demo_fingerprint             SCHEMA PRESENT; 2 populated
+  security_epoch               SCHEMA PRESENT; 2 populated
+  auth_method                  SCHEMA PRESENT; 2 populated
+  sms_auth_salt                SCHEMA PRESENT; 2 populated
+  sms_encrypted_root           SCHEMA PRESENT; 2 populated
+  sms_root_nonce               SCHEMA PRESENT; 2 populated
+
+CREDENTIALS (0 records)
+  user_id                      SCHEMA PRESENT; 0 populated
+  credential_id                SCHEMA PRESENT; 0 populated
+  public_key                   SCHEMA PRESENT; 0 populated
+  sign_count                   SCHEMA PRESENT; 0 populated
+  transports                   SCHEMA PRESENT; 0 populated
+  prf_supported                SCHEMA PRESENT; 0 populated
+
+ACCOUNTS (2 records)
+  account_id                   SCHEMA PRESENT; 2 populated
+  owner_user_id                SCHEMA PRESENT; 2 populated
+  encrypted_metadata           SCHEMA PRESENT; 2 populated
+  metadata_nonce               SCHEMA PRESENT; 2 populated
+  revision                     SCHEMA PRESENT; 2 populated
+  derivation_version           SCHEMA PRESENT; 2 populated
+  format_version               SCHEMA PRESENT; 2 populated
+  record_version               SCHEMA PRESENT; 2 populated
+
+SMS_FACTORS (2 records)
+  user_id                      SCHEMA PRESENT; 2 populated
+  protected_factor             SCHEMA PRESENT; 2 populated
+  factor_nonce                 SCHEMA PRESENT; 2 populated
+
+FORBIDDEN PLAINTEXT COLUMNS
+  K_MP                         NOT PRESENT
+  K_device                     NOT PRESENT
+  K_metadata                   NOT PRESENT
+  K_site                       NOT PRESENT
+  K_sms_factor                 NOT PRESENT
+  K_unlock                     NOT PRESENT
+  master_password              NOT PRESENT
+  mobile_number                NOT PRESENT
+  phone                        NOT PRESENT
+  plaintext_R                  NOT PRESENT
+  plaintext_domain             NOT PRESENT
+  plaintext_username           NOT PRESENT
+  recovery_secret              NOT PRESENT
+  website_password             NOT PRESENT
+
+Schema audit passed. This proves column absence, not ciphertext contents; run persistence tests too.

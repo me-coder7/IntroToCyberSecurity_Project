@@ -1,0 +1,4 @@
+operation,runtime,paper_baseline,count,mean,median,std_dev,minimum,maximum,p95
+v1_generation,CPython / native argon2-cffi,True,30,86.24203000000001,84.8221,5.290651528625263,80.9862,110.9682,91.89394999999999
+v2_unlock,Node / hash-wasm + WebCrypto,True,30,208.61598999999998,201.62635,24.66557065806156,190.6592,290.665,272.01182499999993
+v2_generation,Node / hash-wasm + WebCrypto,True,30,0.36107333333333336,0.35805,0.11863748588650748,0.1979,0.6577,0.576295

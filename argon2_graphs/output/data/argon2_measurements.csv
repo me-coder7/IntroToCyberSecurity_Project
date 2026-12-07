@@ -1,0 +1,781 @@
+sweep,memory_mib,time_cost,parallelism,engine,run,latency_ms
+memory,16,3,2,V1 native C (argon2-cffi),1,48.7074
+memory,16,3,2,V1 native C (argon2-cffi),2,62.1189
+memory,16,3,2,V1 native C (argon2-cffi),3,58.3211
+memory,16,3,2,V1 native C (argon2-cffi),4,61.1403
+memory,16,3,2,V1 native C (argon2-cffi),5,59.518
+memory,16,3,2,V1 native C (argon2-cffi),6,50.7835
+memory,16,3,2,V1 native C (argon2-cffi),7,67.8724
+memory,16,3,2,V1 native C (argon2-cffi),8,60.0572
+memory,16,3,2,V1 native C (argon2-cffi),9,42.4702
+memory,16,3,2,V1 native C (argon2-cffi),10,44.4419
+memory,16,3,2,V1 native C (argon2-cffi),11,42.326
+memory,16,3,2,V1 native C (argon2-cffi),12,45.4325
+memory,16,3,2,V1 native C (argon2-cffi),13,39.9741
+memory,16,3,2,V1 native C (argon2-cffi),14,36.6976
+memory,16,3,2,V1 native C (argon2-cffi),15,30.5787
+memory,16,3,2,V1 native C (argon2-cffi),16,36.8092
+memory,16,3,2,V1 native C (argon2-cffi),17,38.2607
+memory,16,3,2,V1 native C (argon2-cffi),18,27.8004
+memory,16,3,2,V1 native C (argon2-cffi),19,32.3776
+memory,16,3,2,V1 native C (argon2-cffi),20,31.2907
+memory,16,3,2,V1 native C (argon2-cffi),21,35.7237
+memory,16,3,2,V1 native C (argon2-cffi),22,41.23
+memory,16,3,2,V1 native C (argon2-cffi),23,24.9079
+memory,16,3,2,V1 native C (argon2-cffi),24,30.2804
+memory,16,3,2,V1 native C (argon2-cffi),25,28.4294
+memory,16,3,2,V1 native C (argon2-cffi),26,57.2519
+memory,16,3,2,V1 native C (argon2-cffi),27,38.1328
+memory,16,3,2,V1 native C (argon2-cffi),28,28.3899
+memory,16,3,2,V1 native C (argon2-cffi),29,24.6613
+memory,16,3,2,V1 native C (argon2-cffi),30,23.7767
+memory,32,3,2,V1 native C (argon2-cffi),1,45.7152
+memory,32,3,2,V1 native C (argon2-cffi),2,50.213
+memory,32,3,2,V1 native C (argon2-cffi),3,45.6874
+memory,32,3,2,V1 native C (argon2-cffi),4,53.7273
+memory,32,3,2,V1 native C (argon2-cffi),5,45.5782
+memory,32,3,2,V1 native C (argon2-cffi),6,45.0879
+memory,32,3,2,V1 native C (argon2-cffi),7,45.4282
+memory,32,3,2,V1 native C (argon2-cffi),8,45.4016
+memory,32,3,2,V1 native C (argon2-cffi),9,45.569
+memory,32,3,2,V1 native C (argon2-cffi),10,45.6155
+memory,32,3,2,V1 native C (argon2-cffi),11,45.7872
+memory,32,3,2,V1 native C (argon2-cffi),12,44.9672
+memory,32,3,2,V1 native C (argon2-cffi),13,44.3232
+memory,32,3,2,V1 native C (argon2-cffi),14,45.7254
+memory,32,3,2,V1 native C (argon2-cffi),15,48.0129
+memory,32,3,2,V1 native C (argon2-cffi),16,45.3207
+memory,32,3,2,V1 native C (argon2-cffi),17,45.8589
+memory,32,3,2,V1 native C (argon2-cffi),18,44.3576
+memory,32,3,2,V1 native C (argon2-cffi),19,44.5206
+memory,32,3,2,V1 native C (argon2-cffi),20,44.6856
+memory,32,3,2,V1 native C (argon2-cffi),21,46.4448
+memory,32,3,2,V1 native C (argon2-cffi),22,46.1665
+memory,32,3,2,V1 native C (argon2-cffi),23,47.7748
+memory,32,3,2,V1 native C (argon2-cffi),24,44.4727
+memory,32,3,2,V1 native C (argon2-cffi),25,45.0973
+memory,32,3,2,V1 native C (argon2-cffi),26,45.4106
+memory,32,3,2,V1 native C (argon2-cffi),27,49.8758
+memory,32,3,2,V1 native C (argon2-cffi),28,45.8593
+memory,32,3,2,V1 native C (argon2-cffi),29,45.0276
+memory,32,3,2,V1 native C (argon2-cffi),30,50.8262
+memory,64,3,2,V1 native C (argon2-cffi),1,96.76
+memory,64,3,2,V1 native C (argon2-cffi),2,90.138
+memory,64,3,2,V1 native C (argon2-cffi),3,91.7421
+memory,64,3,2,V1 native C (argon2-cffi),4,90.6952
+memory,64,3,2,V1 native C (argon2-cffi),5,89.6357
+memory,64,3,2,V1 native C (argon2-cffi),6,89.0859
+memory,64,3,2,V1 native C (argon2-cffi),7,97.2721
+memory,64,3,2,V1 native C (argon2-cffi),8,91.1469
+memory,64,3,2,V1 native C (argon2-cffi),9,89.1088
+memory,64,3,2,V1 native C (argon2-cffi),10,93.3702
+memory,64,3,2,V1 native C (argon2-cffi),11,96.387
+memory,64,3,2,V1 native C (argon2-cffi),12,101.828
+memory,64,3,2,V1 native C (argon2-cffi),13,94.6268
+memory,64,3,2,V1 native C (argon2-cffi),14,89.3771
+memory,64,3,2,V1 native C (argon2-cffi),15,88.6529
+memory,64,3,2,V1 native C (argon2-cffi),16,90.729
+memory,64,3,2,V1 native C (argon2-cffi),17,89.333
+memory,64,3,2,V1 native C (argon2-cffi),18,90.27
+memory,64,3,2,V1 native C (argon2-cffi),19,90.3366
+memory,64,3,2,V1 native C (argon2-cffi),20,88.7707
+memory,64,3,2,V1 native C (argon2-cffi),21,91.15
+memory,64,3,2,V1 native C (argon2-cffi),22,91.6835
+memory,64,3,2,V1 native C (argon2-cffi),23,90.5693
+memory,64,3,2,V1 native C (argon2-cffi),24,89.4157
+memory,64,3,2,V1 native C (argon2-cffi),25,88.9454
+memory,64,3,2,V1 native C (argon2-cffi),26,89.7953
+memory,64,3,2,V1 native C (argon2-cffi),27,111.9578
+memory,64,3,2,V1 native C (argon2-cffi),28,93.0251
+memory,64,3,2,V1 native C (argon2-cffi),29,101.834
+memory,64,3,2,V1 native C (argon2-cffi),30,96.8993
+memory,128,3,2,V1 native C (argon2-cffi),1,204.4487
+memory,128,3,2,V1 native C (argon2-cffi),2,178.1631
+memory,128,3,2,V1 native C (argon2-cffi),3,184.2775
+memory,128,3,2,V1 native C (argon2-cffi),4,220.1444
+memory,128,3,2,V1 native C (argon2-cffi),5,200.9711
+memory,128,3,2,V1 native C (argon2-cffi),6,180.3787
+memory,128,3,2,V1 native C (argon2-cffi),7,184.9054
+memory,128,3,2,V1 native C (argon2-cffi),8,179.1722
+memory,128,3,2,V1 native C (argon2-cffi),9,181.3591
+memory,128,3,2,V1 native C (argon2-cffi),10,197.3896
+memory,128,3,2,V1 native C (argon2-cffi),11,197.4252
+memory,128,3,2,V1 native C (argon2-cffi),12,191.8991
+memory,128,3,2,V1 native C (argon2-cffi),13,195.6281
+memory,128,3,2,V1 native C (argon2-cffi),14,218.8474
+memory,128,3,2,V1 native C (argon2-cffi),15,189.6683
+memory,128,3,2,V1 native C (argon2-cffi),16,179.4637
+memory,128,3,2,V1 native C (argon2-cffi),17,187.5017
+memory,128,3,2,V1 native C (argon2-cffi),18,188.0153
+memory,128,3,2,V1 native C (argon2-cffi),19,181.2968
+memory,128,3,2,V1 native C (argon2-cffi),20,173.3167
+memory,128,3,2,V1 native C (argon2-cffi),21,174.6386
+memory,128,3,2,V1 native C (argon2-cffi),22,185.4368
+memory,128,3,2,V1 native C (argon2-cffi),23,189.2148
+memory,128,3,2,V1 native C (argon2-cffi),24,185.8026
+memory,128,3,2,V1 native C (argon2-cffi),25,219.1607
+memory,128,3,2,V1 native C (argon2-cffi),26,192.2746
+memory,128,3,2,V1 native C (argon2-cffi),27,227.8567
+memory,128,3,2,V1 native C (argon2-cffi),28,175.9898
+memory,128,3,2,V1 native C (argon2-cffi),29,176.102
+memory,128,3,2,V1 native C (argon2-cffi),30,188.8054
+memory,256,3,2,V1 native C (argon2-cffi),1,395.6677
+memory,256,3,2,V1 native C (argon2-cffi),2,479.0697
+memory,256,3,2,V1 native C (argon2-cffi),3,496.0059
+memory,256,3,2,V1 native C (argon2-cffi),4,410.0654
+memory,256,3,2,V1 native C (argon2-cffi),5,350.9006
+memory,256,3,2,V1 native C (argon2-cffi),6,343.855
+memory,256,3,2,V1 native C (argon2-cffi),7,348.7508
+memory,256,3,2,V1 native C (argon2-cffi),8,351.2164
+memory,256,3,2,V1 native C (argon2-cffi),9,363.3407
+memory,256,3,2,V1 native C (argon2-cffi),10,377.274
+memory,256,3,2,V1 native C (argon2-cffi),11,355.759
+memory,256,3,2,V1 native C (argon2-cffi),12,368.5839
+memory,256,3,2,V1 native C (argon2-cffi),13,363.1352
+memory,256,3,2,V1 native C (argon2-cffi),14,351.9929
+memory,256,3,2,V1 native C (argon2-cffi),15,387.2147
+memory,256,3,2,V1 native C (argon2-cffi),16,376.302
+memory,256,3,2,V1 native C (argon2-cffi),17,383.6584
+memory,256,3,2,V1 native C (argon2-cffi),18,357.7638
+memory,256,3,2,V1 native C (argon2-cffi),19,343.0782
+memory,256,3,2,V1 native C (argon2-cffi),20,348.8218
+memory,256,3,2,V1 native C (argon2-cffi),21,341.792
+memory,256,3,2,V1 native C (argon2-cffi),22,341.6303
+memory,256,3,2,V1 native C (argon2-cffi),23,340.9132
+memory,256,3,2,V1 native C (argon2-cffi),24,338.4295
+memory,256,3,2,V1 native C (argon2-cffi),25,342.057
+memory,256,3,2,V1 native C (argon2-cffi),26,343.0867
+memory,256,3,2,V1 native C (argon2-cffi),27,341.6005
+memory,256,3,2,V1 native C (argon2-cffi),28,339.3488
+memory,256,3,2,V1 native C (argon2-cffi),29,340.4034
+memory,256,3,2,V1 native C (argon2-cffi),30,340.0284
+time,64,1,2,V1 native C (argon2-cffi),1,37.0952
+time,64,1,2,V1 native C (argon2-cffi),2,38.2868
+time,64,1,2,V1 native C (argon2-cffi),3,36.766
+time,64,1,2,V1 native C (argon2-cffi),4,37.759
+time,64,1,2,V1 native C (argon2-cffi),5,37.1035
+time,64,1,2,V1 native C (argon2-cffi),6,37.3068
+time,64,1,2,V1 native C (argon2-cffi),7,36.9015
+time,64,1,2,V1 native C (argon2-cffi),8,40.3315
+time,64,1,2,V1 native C (argon2-cffi),9,37.3571
+time,64,1,2,V1 native C (argon2-cffi),10,35.2881
+time,64,1,2,V1 native C (argon2-cffi),11,38.5759
+time,64,1,2,V1 native C (argon2-cffi),12,37.1083
+time,64,1,2,V1 native C (argon2-cffi),13,38.1366
+time,64,1,2,V1 native C (argon2-cffi),14,36.7001
+time,64,1,2,V1 native C (argon2-cffi),15,39.4832
+time,64,1,2,V1 native C (argon2-cffi),16,60.4711
+time,64,1,2,V1 native C (argon2-cffi),17,47.0415
+time,64,1,2,V1 native C (argon2-cffi),18,52.6847
+time,64,1,2,V1 native C (argon2-cffi),19,38.4341
+time,64,1,2,V1 native C (argon2-cffi),20,45.6813
+time,64,1,2,V1 native C (argon2-cffi),21,35.6516
+time,64,1,2,V1 native C (argon2-cffi),22,48.8185
+time,64,1,2,V1 native C (argon2-cffi),23,54.1188
+time,64,1,2,V1 native C (argon2-cffi),24,38.4758
+time,64,1,2,V1 native C (argon2-cffi),25,36.293
+time,64,1,2,V1 native C (argon2-cffi),26,36.8718
+time,64,1,2,V1 native C (argon2-cffi),27,38.2766
+time,64,1,2,V1 native C (argon2-cffi),28,39.4162
+time,64,1,2,V1 native C (argon2-cffi),29,36.1845
+time,64,1,2,V1 native C (argon2-cffi),30,44.712
+time,64,2,2,V1 native C (argon2-cffi),1,60.989
+time,64,2,2,V1 native C (argon2-cffi),2,61.749
+time,64,2,2,V1 native C (argon2-cffi),3,65.3753
+time,64,2,2,V1 native C (argon2-cffi),4,61.0914
+time,64,2,2,V1 native C (argon2-cffi),5,59.8638
+time,64,2,2,V1 native C (argon2-cffi),6,59.1496
+time,64,2,2,V1 native C (argon2-cffi),7,61.0443
+time,64,2,2,V1 native C (argon2-cffi),8,63.6474
+time,64,2,2,V1 native C (argon2-cffi),9,71.8166
+time,64,2,2,V1 native C (argon2-cffi),10,72.7771
+time,64,2,2,V1 native C (argon2-cffi),11,60.3186
+time,64,2,2,V1 native C (argon2-cffi),12,60.3081
+time,64,2,2,V1 native C (argon2-cffi),13,66.2418
+time,64,2,2,V1 native C (argon2-cffi),14,61.3016
+time,64,2,2,V1 native C (argon2-cffi),15,64.6813
+time,64,2,2,V1 native C (argon2-cffi),16,61.712
+time,64,2,2,V1 native C (argon2-cffi),17,81.2034
+time,64,2,2,V1 native C (argon2-cffi),18,61.4177
+time,64,2,2,V1 native C (argon2-cffi),19,66.0697
+time,64,2,2,V1 native C (argon2-cffi),20,70.0482
+time,64,2,2,V1 native C (argon2-cffi),21,60.3751
+time,64,2,2,V1 native C (argon2-cffi),22,61.0049
+time,64,2,2,V1 native C (argon2-cffi),23,58.5128
+time,64,2,2,V1 native C (argon2-cffi),24,60.6682
+time,64,2,2,V1 native C (argon2-cffi),25,65.0775
+time,64,2,2,V1 native C (argon2-cffi),26,62.9219
+time,64,2,2,V1 native C (argon2-cffi),27,66.8305
+time,64,2,2,V1 native C (argon2-cffi),28,65.9001
+time,64,2,2,V1 native C (argon2-cffi),29,68.8143
+time,64,2,2,V1 native C (argon2-cffi),30,61.9516
+time,64,3,2,V1 native C (argon2-cffi),1,92.0142
+time,64,3,2,V1 native C (argon2-cffi),2,83.4655
+time,64,3,2,V1 native C (argon2-cffi),3,83.1991
+time,64,3,2,V1 native C (argon2-cffi),4,90.9747
+time,64,3,2,V1 native C (argon2-cffi),5,82.1506
+time,64,3,2,V1 native C (argon2-cffi),6,87.9405
+time,64,3,2,V1 native C (argon2-cffi),7,84.2332
+time,64,3,2,V1 native C (argon2-cffi),8,81.6147
+time,64,3,2,V1 native C (argon2-cffi),9,82.8196
+time,64,3,2,V1 native C (argon2-cffi),10,82.699
+time,64,3,2,V1 native C (argon2-cffi),11,82.1809
+time,64,3,2,V1 native C (argon2-cffi),12,84.7102
+time,64,3,2,V1 native C (argon2-cffi),13,82.8481
+time,64,3,2,V1 native C (argon2-cffi),14,83.8106
+time,64,3,2,V1 native C (argon2-cffi),15,86.9658
+time,64,3,2,V1 native C (argon2-cffi),16,81.5865
+time,64,3,2,V1 native C (argon2-cffi),17,82.5475
+time,64,3,2,V1 native C (argon2-cffi),18,83.6755
+time,64,3,2,V1 native C (argon2-cffi),19,81.5244
+time,64,3,2,V1 native C (argon2-cffi),20,87.861
+time,64,3,2,V1 native C (argon2-cffi),21,83.0305
+time,64,3,2,V1 native C (argon2-cffi),22,82.6776
+time,64,3,2,V1 native C (argon2-cffi),23,82.9473
+time,64,3,2,V1 native C (argon2-cffi),24,83.1651
+time,64,3,2,V1 native C (argon2-cffi),25,85.8673
+time,64,3,2,V1 native C (argon2-cffi),26,86.8716
+time,64,3,2,V1 native C (argon2-cffi),27,83.6199
+time,64,3,2,V1 native C (argon2-cffi),28,83.4718
+time,64,3,2,V1 native C (argon2-cffi),29,83.7086
+time,64,3,2,V1 native C (argon2-cffi),30,87.1874
+time,64,4,2,V1 native C (argon2-cffi),1,109.289
+time,64,4,2,V1 native C (argon2-cffi),2,111.3005
+time,64,4,2,V1 native C (argon2-cffi),3,117.9708
+time,64,4,2,V1 native C (argon2-cffi),4,107.4781
+time,64,4,2,V1 native C (argon2-cffi),5,106.8698
+time,64,4,2,V1 native C (argon2-cffi),6,105.6603
+time,64,4,2,V1 native C (argon2-cffi),7,106.7043
+time,64,4,2,V1 native C (argon2-cffi),8,106.5833
+time,64,4,2,V1 native C (argon2-cffi),9,106.0739
+time,64,4,2,V1 native C (argon2-cffi),10,109.3073
+time,64,4,2,V1 native C (argon2-cffi),11,107.4247
+time,64,4,2,V1 native C (argon2-cffi),12,106.9178
+time,64,4,2,V1 native C (argon2-cffi),13,105.7923
+time,64,4,2,V1 native C (argon2-cffi),14,104.7643
+time,64,4,2,V1 native C (argon2-cffi),15,106.0286
+time,64,4,2,V1 native C (argon2-cffi),16,105.3133
+time,64,4,2,V1 native C (argon2-cffi),17,104.5285
+time,64,4,2,V1 native C (argon2-cffi),18,107.6937
+time,64,4,2,V1 native C (argon2-cffi),19,107.8264
+time,64,4,2,V1 native C (argon2-cffi),20,112.127
+time,64,4,2,V1 native C (argon2-cffi),21,117.5858
+time,64,4,2,V1 native C (argon2-cffi),22,123.4701
+time,64,4,2,V1 native C (argon2-cffi),23,107.7721
+time,64,4,2,V1 native C (argon2-cffi),24,129.3585
+time,64,4,2,V1 native C (argon2-cffi),25,114.1068
+time,64,4,2,V1 native C (argon2-cffi),26,108.5974
+time,64,4,2,V1 native C (argon2-cffi),27,117.087
+time,64,4,2,V1 native C (argon2-cffi),28,127.9564
+time,64,4,2,V1 native C (argon2-cffi),29,144.4025
+time,64,4,2,V1 native C (argon2-cffi),30,118.8662
+time,64,5,2,V1 native C (argon2-cffi),1,132.9607
+time,64,5,2,V1 native C (argon2-cffi),2,131.2984
+time,64,5,2,V1 native C (argon2-cffi),3,131.2693
+time,64,5,2,V1 native C (argon2-cffi),4,129.9301
+time,64,5,2,V1 native C (argon2-cffi),5,138.147
+time,64,5,2,V1 native C (argon2-cffi),6,130.0758
+time,64,5,2,V1 native C (argon2-cffi),7,131.9311
+time,64,5,2,V1 native C (argon2-cffi),8,130.4163
+time,64,5,2,V1 native C (argon2-cffi),9,127.9721
+time,64,5,2,V1 native C (argon2-cffi),10,145.0713
+time,64,5,2,V1 native C (argon2-cffi),11,143.0623
+time,64,5,2,V1 native C (argon2-cffi),12,137.8706
+time,64,5,2,V1 native C (argon2-cffi),13,130.2669
+time,64,5,2,V1 native C (argon2-cffi),14,131.9959
+time,64,5,2,V1 native C (argon2-cffi),15,129.9319
+time,64,5,2,V1 native C (argon2-cffi),16,140.699
+time,64,5,2,V1 native C (argon2-cffi),17,143.7111
+time,64,5,2,V1 native C (argon2-cffi),18,126.6526
+time,64,5,2,V1 native C (argon2-cffi),19,129.403
+time,64,5,2,V1 native C (argon2-cffi),20,131.8905
+time,64,5,2,V1 native C (argon2-cffi),21,126.1419
+time,64,5,2,V1 native C (argon2-cffi),22,128.0927
+time,64,5,2,V1 native C (argon2-cffi),23,129.0172
+time,64,5,2,V1 native C (argon2-cffi),24,128.1861
+time,64,5,2,V1 native C (argon2-cffi),25,125.9716
+time,64,5,2,V1 native C (argon2-cffi),26,127.9745
+time,64,5,2,V1 native C (argon2-cffi),27,125.6881
+time,64,5,2,V1 native C (argon2-cffi),28,130.1051
+time,64,5,2,V1 native C (argon2-cffi),29,128.0809
+time,64,5,2,V1 native C (argon2-cffi),30,129.2296
+parallelism,64,3,1,V1 native C (argon2-cffi),1,148.107
+parallelism,64,3,1,V1 native C (argon2-cffi),2,145.4848
+parallelism,64,3,1,V1 native C (argon2-cffi),3,159.1517
+parallelism,64,3,1,V1 native C (argon2-cffi),4,172.4538
+parallelism,64,3,1,V1 native C (argon2-cffi),5,174.5712
+parallelism,64,3,1,V1 native C (argon2-cffi),6,144.0243
+parallelism,64,3,1,V1 native C (argon2-cffi),7,156.805
+parallelism,64,3,1,V1 native C (argon2-cffi),8,180.557
+parallelism,64,3,1,V1 native C (argon2-cffi),9,180.115
+parallelism,64,3,1,V1 native C (argon2-cffi),10,176.15
+parallelism,64,3,1,V1 native C (argon2-cffi),11,184.8425
+parallelism,64,3,1,V1 native C (argon2-cffi),12,152.2888
+parallelism,64,3,1,V1 native C (argon2-cffi),13,142.6051
+parallelism,64,3,1,V1 native C (argon2-cffi),14,171.5823
+parallelism,64,3,1,V1 native C (argon2-cffi),15,144.3348
+parallelism,64,3,1,V1 native C (argon2-cffi),16,145.2533
+parallelism,64,3,1,V1 native C (argon2-cffi),17,147.3393
+parallelism,64,3,1,V1 native C (argon2-cffi),18,188.3217
+parallelism,64,3,1,V1 native C (argon2-cffi),19,143.6183
+parallelism,64,3,1,V1 native C (argon2-cffi),20,166.9778
+parallelism,64,3,1,V1 native C (argon2-cffi),21,192.5736
+parallelism,64,3,1,V1 native C (argon2-cffi),22,157.39
+parallelism,64,3,1,V1 native C (argon2-cffi),23,175.2504
+parallelism,64,3,1,V1 native C (argon2-cffi),24,178.5876
+parallelism,64,3,1,V1 native C (argon2-cffi),25,222.3123
+parallelism,64,3,1,V1 native C (argon2-cffi),26,145.1966
+parallelism,64,3,1,V1 native C (argon2-cffi),27,140.2442
+parallelism,64,3,1,V1 native C (argon2-cffi),28,196.82
+parallelism,64,3,1,V1 native C (argon2-cffi),29,147.5946
+parallelism,64,3,1,V1 native C (argon2-cffi),30,179.9118
+parallelism,64,3,2,V1 native C (argon2-cffi),1,83.094
+parallelism,64,3,2,V1 native C (argon2-cffi),2,85.3338
+parallelism,64,3,2,V1 native C (argon2-cffi),3,82.2724
+parallelism,64,3,2,V1 native C (argon2-cffi),4,83.5573
+parallelism,64,3,2,V1 native C (argon2-cffi),5,82.1708
+parallelism,64,3,2,V1 native C (argon2-cffi),6,80.8141
+parallelism,64,3,2,V1 native C (argon2-cffi),7,83.0357
+parallelism,64,3,2,V1 native C (argon2-cffi),8,83.957
+parallelism,64,3,2,V1 native C (argon2-cffi),9,82.7857
+parallelism,64,3,2,V1 native C (argon2-cffi),10,85.7378
+parallelism,64,3,2,V1 native C (argon2-cffi),11,82.9218
+parallelism,64,3,2,V1 native C (argon2-cffi),12,83.8689
+parallelism,64,3,2,V1 native C (argon2-cffi),13,84.8462
+parallelism,64,3,2,V1 native C (argon2-cffi),14,85.0959
+parallelism,64,3,2,V1 native C (argon2-cffi),15,83.7851
+parallelism,64,3,2,V1 native C (argon2-cffi),16,83.0864
+parallelism,64,3,2,V1 native C (argon2-cffi),17,85.0108
+parallelism,64,3,2,V1 native C (argon2-cffi),18,84.0871
+parallelism,64,3,2,V1 native C (argon2-cffi),19,84.3155
+parallelism,64,3,2,V1 native C (argon2-cffi),20,84.4684
+parallelism,64,3,2,V1 native C (argon2-cffi),21,85.9915
+parallelism,64,3,2,V1 native C (argon2-cffi),22,82.3105
+parallelism,64,3,2,V1 native C (argon2-cffi),23,84.3597
+parallelism,64,3,2,V1 native C (argon2-cffi),24,84.6391
+parallelism,64,3,2,V1 native C (argon2-cffi),25,83.0954
+parallelism,64,3,2,V1 native C (argon2-cffi),26,83.9847
+parallelism,64,3,2,V1 native C (argon2-cffi),27,87.4693
+parallelism,64,3,2,V1 native C (argon2-cffi),28,83.14
+parallelism,64,3,2,V1 native C (argon2-cffi),29,83.9344
+parallelism,64,3,2,V1 native C (argon2-cffi),30,83.6658
+parallelism,64,3,4,V1 native C (argon2-cffi),1,51.5569
+parallelism,64,3,4,V1 native C (argon2-cffi),2,52.1712
+parallelism,64,3,4,V1 native C (argon2-cffi),3,67.6375
+parallelism,64,3,4,V1 native C (argon2-cffi),4,56.3024
+parallelism,64,3,4,V1 native C (argon2-cffi),5,53.449
+parallelism,64,3,4,V1 native C (argon2-cffi),6,49.9889
+parallelism,64,3,4,V1 native C (argon2-cffi),7,51.9942
+parallelism,64,3,4,V1 native C (argon2-cffi),8,51.1105
+parallelism,64,3,4,V1 native C (argon2-cffi),9,52.2572
+parallelism,64,3,4,V1 native C (argon2-cffi),10,54.1937
+parallelism,64,3,4,V1 native C (argon2-cffi),11,59.7927
+parallelism,64,3,4,V1 native C (argon2-cffi),12,65.1192
+parallelism,64,3,4,V1 native C (argon2-cffi),13,61.2442
+parallelism,64,3,4,V1 native C (argon2-cffi),14,54.0283
+parallelism,64,3,4,V1 native C (argon2-cffi),15,59.7487
+parallelism,64,3,4,V1 native C (argon2-cffi),16,53.5069
+parallelism,64,3,4,V1 native C (argon2-cffi),17,51.1672
+parallelism,64,3,4,V1 native C (argon2-cffi),18,55.4247
+parallelism,64,3,4,V1 native C (argon2-cffi),19,63.561
+parallelism,64,3,4,V1 native C (argon2-cffi),20,60.7873
+parallelism,64,3,4,V1 native C (argon2-cffi),21,67.0167
+parallelism,64,3,4,V1 native C (argon2-cffi),22,59.1876
+parallelism,64,3,4,V1 native C (argon2-cffi),23,54.208
+parallelism,64,3,4,V1 native C (argon2-cffi),24,53.2115
+parallelism,64,3,4,V1 native C (argon2-cffi),25,61.4995
+parallelism,64,3,4,V1 native C (argon2-cffi),26,54.8232
+parallelism,64,3,4,V1 native C (argon2-cffi),27,54.473
+parallelism,64,3,4,V1 native C (argon2-cffi),28,51.17
+parallelism,64,3,4,V1 native C (argon2-cffi),29,57.911
+parallelism,64,3,4,V1 native C (argon2-cffi),30,51.3221
+memory,16,3,2,V2 browser WASM,1,103.90000000596046
+memory,16,3,2,V2 browser WASM,2,108.0
+memory,16,3,2,V2 browser WASM,3,93.79999999701977
+memory,16,3,2,V2 browser WASM,4,145.90000000596046
+memory,16,3,2,V2 browser WASM,5,168.0
+memory,16,3,2,V2 browser WASM,6,91.59999999403954
+memory,16,3,2,V2 browser WASM,7,134.0
+memory,16,3,2,V2 browser WASM,8,120.80000001192093
+memory,16,3,2,V2 browser WASM,9,89.29999999701977
+memory,16,3,2,V2 browser WASM,10,97.79999999701977
+memory,16,3,2,V2 browser WASM,11,95.6000000089407
+memory,16,3,2,V2 browser WASM,12,93.20000000298023
+memory,16,3,2,V2 browser WASM,13,96.0
+memory,16,3,2,V2 browser WASM,14,120.0
+memory,16,3,2,V2 browser WASM,15,99.29999999701977
+memory,16,3,2,V2 browser WASM,16,107.1000000089407
+memory,16,3,2,V2 browser WASM,17,92.69999998807907
+memory,16,3,2,V2 browser WASM,18,95.0
+memory,16,3,2,V2 browser WASM,19,89.70000000298023
+memory,16,3,2,V2 browser WASM,20,99.90000000596046
+memory,16,3,2,V2 browser WASM,21,91.29999999701977
+memory,16,3,2,V2 browser WASM,22,96.70000000298023
+memory,16,3,2,V2 browser WASM,23,97.79999999701977
+memory,16,3,2,V2 browser WASM,24,111.0
+memory,16,3,2,V2 browser WASM,25,121.29999999701977
+memory,16,3,2,V2 browser WASM,26,94.29999999701977
+memory,16,3,2,V2 browser WASM,27,88.30000001192093
+memory,16,3,2,V2 browser WASM,28,97.79999999701977
+memory,16,3,2,V2 browser WASM,29,101.29999999701977
+memory,16,3,2,V2 browser WASM,30,97.09999999403954
+memory,32,3,2,V2 browser WASM,1,212.79999999701977
+memory,32,3,2,V2 browser WASM,2,191.40000000596046
+memory,32,3,2,V2 browser WASM,3,230.5
+memory,32,3,2,V2 browser WASM,4,260.0
+memory,32,3,2,V2 browser WASM,5,242.20000000298023
+memory,32,3,2,V2 browser WASM,6,209.8999999910593
+memory,32,3,2,V2 browser WASM,7,199.90000000596046
+memory,32,3,2,V2 browser WASM,8,185.20000000298023
+memory,32,3,2,V2 browser WASM,9,189.5
+memory,32,3,2,V2 browser WASM,10,182.09999999403954
+memory,32,3,2,V2 browser WASM,11,216.09999999403954
+memory,32,3,2,V2 browser WASM,12,185.80000001192093
+memory,32,3,2,V2 browser WASM,13,200.5
+memory,32,3,2,V2 browser WASM,14,187.69999998807907
+memory,32,3,2,V2 browser WASM,15,187.6000000089407
+memory,32,3,2,V2 browser WASM,16,217.8999999910593
+memory,32,3,2,V2 browser WASM,17,198.90000000596046
+memory,32,3,2,V2 browser WASM,18,215.0
+memory,32,3,2,V2 browser WASM,19,205.59999999403954
+memory,32,3,2,V2 browser WASM,20,215.70000000298023
+memory,32,3,2,V2 browser WASM,21,213.79999999701977
+memory,32,3,2,V2 browser WASM,22,211.80000001192093
+memory,32,3,2,V2 browser WASM,23,243.29999999701977
+memory,32,3,2,V2 browser WASM,24,256.20000000298023
+memory,32,3,2,V2 browser WASM,25,204.70000000298023
+memory,32,3,2,V2 browser WASM,26,228.59999999403954
+memory,32,3,2,V2 browser WASM,27,184.90000000596046
+memory,32,3,2,V2 browser WASM,28,185.79999999701977
+memory,32,3,2,V2 browser WASM,29,216.79999999701977
+memory,32,3,2,V2 browser WASM,30,262.40000000596046
+memory,64,3,2,V2 browser WASM,1,407.20000000298023
+memory,64,3,2,V2 browser WASM,2,413.90000000596046
+memory,64,3,2,V2 browser WASM,3,413.79999999701977
+memory,64,3,2,V2 browser WASM,4,443.70000000298023
+memory,64,3,2,V2 browser WASM,5,403.79999999701977
+memory,64,3,2,V2 browser WASM,6,382.79999999701977
+memory,64,3,2,V2 browser WASM,7,390.20000000298023
+memory,64,3,2,V2 browser WASM,8,385.59999999403954
+memory,64,3,2,V2 browser WASM,9,391.29999999701977
+memory,64,3,2,V2 browser WASM,10,455.90000000596046
+memory,64,3,2,V2 browser WASM,11,507.90000000596046
+memory,64,3,2,V2 browser WASM,12,412.69999998807907
+memory,64,3,2,V2 browser WASM,13,433.70000000298023
+memory,64,3,2,V2 browser WASM,14,390.6000000089407
+memory,64,3,2,V2 browser WASM,15,392.69999998807907
+memory,64,3,2,V2 browser WASM,16,395.5
+memory,64,3,2,V2 browser WASM,17,391.20000000298023
+memory,64,3,2,V2 browser WASM,18,383.3999999910593
+memory,64,3,2,V2 browser WASM,19,502.29999999701977
+memory,64,3,2,V2 browser WASM,20,403.1000000089407
+memory,64,3,2,V2 browser WASM,21,471.3999999910593
+memory,64,3,2,V2 browser WASM,22,424.20000000298023
+memory,64,3,2,V2 browser WASM,23,493.40000000596046
+memory,64,3,2,V2 browser WASM,24,489.8999999910593
+memory,64,3,2,V2 browser WASM,25,436.0
+memory,64,3,2,V2 browser WASM,26,433.80000001192093
+memory,64,3,2,V2 browser WASM,27,405.5
+memory,64,3,2,V2 browser WASM,28,426.1000000089407
+memory,64,3,2,V2 browser WASM,29,537.5
+memory,64,3,2,V2 browser WASM,30,443.70000000298023
+memory,128,3,2,V2 browser WASM,1,860.5
+memory,128,3,2,V2 browser WASM,2,829.2999999970198
+memory,128,3,2,V2 browser WASM,3,914.7000000029802
+memory,128,3,2,V2 browser WASM,4,823.7999999970198
+memory,128,3,2,V2 browser WASM,5,836.2999999970198
+memory,128,3,2,V2 browser WASM,6,966.2999999970198
+memory,128,3,2,V2 browser WASM,7,856.6000000089407
+memory,128,3,2,V2 browser WASM,8,801.2000000029802
+memory,128,3,2,V2 browser WASM,9,853.8999999910593
+memory,128,3,2,V2 browser WASM,10,768.1000000089407
+memory,128,3,2,V2 browser WASM,11,758.5
+memory,128,3,2,V2 browser WASM,12,787.0999999940395
+memory,128,3,2,V2 browser WASM,13,889.0999999940395
+memory,128,3,2,V2 browser WASM,14,831.6000000089407
+memory,128,3,2,V2 browser WASM,15,784.5999999940395
+memory,128,3,2,V2 browser WASM,16,850.6000000089407
+memory,128,3,2,V2 browser WASM,17,804.1999999880791
+memory,128,3,2,V2 browser WASM,18,828.5
+memory,128,3,2,V2 browser WASM,19,873.3000000119209
+memory,128,3,2,V2 browser WASM,20,982.6999999880791
+memory,128,3,2,V2 browser WASM,21,893.4000000059605
+memory,128,3,2,V2 browser WASM,22,912.5999999940395
+memory,128,3,2,V2 browser WASM,23,993.6000000089407
+memory,128,3,2,V2 browser WASM,24,1052.2000000029802
+memory,128,3,2,V2 browser WASM,25,1064.300000011921
+memory,128,3,2,V2 browser WASM,26,1120.0999999940395
+memory,128,3,2,V2 browser WASM,27,1417.2000000029802
+memory,128,3,2,V2 browser WASM,28,1499.2000000029802
+memory,128,3,2,V2 browser WASM,29,1272.2999999970198
+memory,128,3,2,V2 browser WASM,30,996.5
+memory,256,3,2,V2 browser WASM,1,2268.9000000059605
+memory,256,3,2,V2 browser WASM,2,2720.5
+memory,256,3,2,V2 browser WASM,3,2337.7999999970198
+memory,256,3,2,V2 browser WASM,4,2856.0
+memory,256,3,2,V2 browser WASM,5,2546.6000000089407
+memory,256,3,2,V2 browser WASM,6,2460.3999999910593
+memory,256,3,2,V2 browser WASM,7,2683.7999999970198
+memory,256,3,2,V2 browser WASM,8,2884.300000011921
+memory,256,3,2,V2 browser WASM,9,2448.7000000029802
+memory,256,3,2,V2 browser WASM,10,2410.5999999940395
+memory,256,3,2,V2 browser WASM,11,2397.7999999970198
+memory,256,3,2,V2 browser WASM,12,2449.800000011921
+memory,256,3,2,V2 browser WASM,13,2580.3999999910593
+memory,256,3,2,V2 browser WASM,14,2279.0
+memory,256,3,2,V2 browser WASM,15,1784.2999999970198
+memory,256,3,2,V2 browser WASM,16,1996.8999999910593
+memory,256,3,2,V2 browser WASM,17,2490.4000000059605
+memory,256,3,2,V2 browser WASM,18,2486.4000000059605
+memory,256,3,2,V2 browser WASM,19,2011.699999988079
+memory,256,3,2,V2 browser WASM,20,2250.7000000029802
+memory,256,3,2,V2 browser WASM,21,2132.9000000059605
+memory,256,3,2,V2 browser WASM,22,1731.5
+memory,256,3,2,V2 browser WASM,23,2047.5
+memory,256,3,2,V2 browser WASM,24,2302.5
+memory,256,3,2,V2 browser WASM,25,2714.8999999910593
+memory,256,3,2,V2 browser WASM,26,3146.2000000029802
+memory,256,3,2,V2 browser WASM,27,2828.7999999970198
+memory,256,3,2,V2 browser WASM,28,2892.2999999970198
+memory,256,3,2,V2 browser WASM,29,2259.7000000029802
+memory,256,3,2,V2 browser WASM,30,2892.3999999910593
+time,64,1,2,V2 browser WASM,1,167.20000000298023
+time,64,1,2,V2 browser WASM,2,161.70000000298023
+time,64,1,2,V2 browser WASM,3,162.29999999701977
+time,64,1,2,V2 browser WASM,4,170.1000000089407
+time,64,1,2,V2 browser WASM,5,157.29999999701977
+time,64,1,2,V2 browser WASM,6,186.29999999701977
+time,64,1,2,V2 browser WASM,7,170.09999999403954
+time,64,1,2,V2 browser WASM,8,234.80000001192093
+time,64,1,2,V2 browser WASM,9,214.0
+time,64,1,2,V2 browser WASM,10,222.8999999910593
+time,64,1,2,V2 browser WASM,11,286.20000000298023
+time,64,1,2,V2 browser WASM,12,292.0
+time,64,1,2,V2 browser WASM,13,234.29999999701977
+time,64,1,2,V2 browser WASM,14,228.5
+time,64,1,2,V2 browser WASM,15,318.20000000298023
+time,64,1,2,V2 browser WASM,16,262.70000000298023
+time,64,1,2,V2 browser WASM,17,170.20000000298023
+time,64,1,2,V2 browser WASM,18,159.8999999910593
+time,64,1,2,V2 browser WASM,19,207.79999999701977
+time,64,1,2,V2 browser WASM,20,158.70000000298023
+time,64,1,2,V2 browser WASM,21,160.1000000089407
+time,64,1,2,V2 browser WASM,22,188.0
+time,64,1,2,V2 browser WASM,23,171.3999999910593
+time,64,1,2,V2 browser WASM,24,263.90000000596046
+time,64,1,2,V2 browser WASM,25,186.09999999403954
+time,64,1,2,V2 browser WASM,26,203.79999999701977
+time,64,1,2,V2 browser WASM,27,219.90000000596046
+time,64,1,2,V2 browser WASM,28,198.40000000596046
+time,64,1,2,V2 browser WASM,29,247.40000000596046
+time,64,1,2,V2 browser WASM,30,223.8999999910593
+time,64,2,2,V2 browser WASM,1,494.20000000298023
+time,64,2,2,V2 browser WASM,2,308.3999999910593
+time,64,2,2,V2 browser WASM,3,306.40000000596046
+time,64,2,2,V2 browser WASM,4,304.3999999910593
+time,64,2,2,V2 browser WASM,5,301.70000000298023
+time,64,2,2,V2 browser WASM,6,304.90000000596046
+time,64,2,2,V2 browser WASM,7,302.09999999403954
+time,64,2,2,V2 browser WASM,8,303.20000000298023
+time,64,2,2,V2 browser WASM,9,304.90000000596046
+time,64,2,2,V2 browser WASM,10,310.8999999910593
+time,64,2,2,V2 browser WASM,11,316.40000000596046
+time,64,2,2,V2 browser WASM,12,320.79999999701977
+time,64,2,2,V2 browser WASM,13,317.5
+time,64,2,2,V2 browser WASM,14,333.5
+time,64,2,2,V2 browser WASM,15,327.40000000596046
+time,64,2,2,V2 browser WASM,16,323.3999999910593
+time,64,2,2,V2 browser WASM,17,346.70000000298023
+time,64,2,2,V2 browser WASM,18,353.70000000298023
+time,64,2,2,V2 browser WASM,19,324.5
+time,64,2,2,V2 browser WASM,20,342.29999999701977
+time,64,2,2,V2 browser WASM,21,351.70000000298023
+time,64,2,2,V2 browser WASM,22,487.6000000089407
+time,64,2,2,V2 browser WASM,23,488.79999999701977
+time,64,2,2,V2 browser WASM,24,383.8999999910593
+time,64,2,2,V2 browser WASM,25,333.5
+time,64,2,2,V2 browser WASM,26,305.5
+time,64,2,2,V2 browser WASM,27,310.8999999910593
+time,64,2,2,V2 browser WASM,28,313.5
+time,64,2,2,V2 browser WASM,29,300.80000001192093
+time,64,2,2,V2 browser WASM,30,301.69999998807907
+time,64,3,2,V2 browser WASM,1,457.6000000089407
+time,64,3,2,V2 browser WASM,2,460.59999999403954
+time,64,3,2,V2 browser WASM,3,459.09999999403954
+time,64,3,2,V2 browser WASM,4,461.20000000298023
+time,64,3,2,V2 browser WASM,5,457.6000000089407
+time,64,3,2,V2 browser WASM,6,460.0
+time,64,3,2,V2 browser WASM,7,458.20000000298023
+time,64,3,2,V2 browser WASM,8,465.70000000298023
+time,64,3,2,V2 browser WASM,9,476.5
+time,64,3,2,V2 browser WASM,10,457.0
+time,64,3,2,V2 browser WASM,11,469.3999999910593
+time,64,3,2,V2 browser WASM,12,463.09999999403954
+time,64,3,2,V2 browser WASM,13,699.9000000059605
+time,64,3,2,V2 browser WASM,14,984.0
+time,64,3,2,V2 browser WASM,15,480.09999999403954
+time,64,3,2,V2 browser WASM,16,490.0
+time,64,3,2,V2 browser WASM,17,454.70000000298023
+time,64,3,2,V2 browser WASM,18,472.29999999701977
+time,64,3,2,V2 browser WASM,19,462.0
+time,64,3,2,V2 browser WASM,20,561.4000000059605
+time,64,3,2,V2 browser WASM,21,739.9000000059605
+time,64,3,2,V2 browser WASM,22,676.5999999940395
+time,64,3,2,V2 browser WASM,23,470.90000000596046
+time,64,3,2,V2 browser WASM,24,483.29999999701977
+time,64,3,2,V2 browser WASM,25,473.8999999910593
+time,64,3,2,V2 browser WASM,26,477.70000000298023
+time,64,3,2,V2 browser WASM,27,472.6000000089407
+time,64,3,2,V2 browser WASM,28,460.19999998807907
+time,64,3,2,V2 browser WASM,29,464.70000000298023
+time,64,3,2,V2 browser WASM,30,464.29999999701977
+time,64,4,2,V2 browser WASM,1,621.7000000029802
+time,64,4,2,V2 browser WASM,2,612.7000000029802
+time,64,4,2,V2 browser WASM,3,743.7999999970198
+time,64,4,2,V2 browser WASM,4,1199.9000000059605
+time,64,4,2,V2 browser WASM,5,827.6000000089407
+time,64,4,2,V2 browser WASM,6,655.8999999910593
+time,64,4,2,V2 browser WASM,7,629.6000000089407
+time,64,4,2,V2 browser WASM,8,631.5
+time,64,4,2,V2 browser WASM,9,646.5999999940395
+time,64,4,2,V2 browser WASM,10,612.2000000029802
+time,64,4,2,V2 browser WASM,11,624.2000000029802
+time,64,4,2,V2 browser WASM,12,615.8999999910593
+time,64,4,2,V2 browser WASM,13,606.3000000119209
+time,64,4,2,V2 browser WASM,14,600.7999999970198
+time,64,4,2,V2 browser WASM,15,533.5999999940395
+time,64,4,2,V2 browser WASM,16,533.7999999970198
+time,64,4,2,V2 browser WASM,17,538.0
+time,64,4,2,V2 browser WASM,18,542.4000000059605
+time,64,4,2,V2 browser WASM,19,540.2999999970198
+time,64,4,2,V2 browser WASM,20,552.1000000089407
+time,64,4,2,V2 browser WASM,21,625.3999999910593
+time,64,4,2,V2 browser WASM,22,637.5999999940395
+time,64,4,2,V2 browser WASM,23,620.0
+time,64,4,2,V2 browser WASM,24,689.0999999940395
+time,64,4,2,V2 browser WASM,25,568.6000000089407
+time,64,4,2,V2 browser WASM,26,850.0999999940395
+time,64,4,2,V2 browser WASM,27,710.5999999940395
+time,64,4,2,V2 browser WASM,28,662.7000000029802
+time,64,4,2,V2 browser WASM,29,1000.9000000059605
+time,64,4,2,V2 browser WASM,30,1214.3999999910593
+time,64,5,2,V2 browser WASM,1,759.4000000059605
+time,64,5,2,V2 browser WASM,2,759.5
+time,64,5,2,V2 browser WASM,3,773.0999999940395
+time,64,5,2,V2 browser WASM,4,762.8999999910593
+time,64,5,2,V2 browser WASM,5,771.0
+time,64,5,2,V2 browser WASM,6,758.8999999910593
+time,64,5,2,V2 browser WASM,7,766.2000000029802
+time,64,5,2,V2 browser WASM,8,761.2999999970198
+time,64,5,2,V2 browser WASM,9,766.7999999970198
+time,64,5,2,V2 browser WASM,10,782.7000000029802
+time,64,5,2,V2 browser WASM,11,766.6000000089407
+time,64,5,2,V2 browser WASM,12,997.1999999880791
+time,64,5,2,V2 browser WASM,13,1672.2000000029802
+time,64,5,2,V2 browser WASM,14,1273.2999999970198
+time,64,5,2,V2 browser WASM,15,1077.9000000059605
+time,64,5,2,V2 browser WASM,16,773.5
+time,64,5,2,V2 browser WASM,17,762.5
+time,64,5,2,V2 browser WASM,18,775.5999999940395
+time,64,5,2,V2 browser WASM,19,756.4000000059605
+time,64,5,2,V2 browser WASM,20,757.8999999910593
+time,64,5,2,V2 browser WASM,21,765.3000000119209
+time,64,5,2,V2 browser WASM,22,769.2999999970198
+time,64,5,2,V2 browser WASM,23,775.5
+time,64,5,2,V2 browser WASM,24,781.4000000059605
+time,64,5,2,V2 browser WASM,25,790.2999999970198
+time,64,5,2,V2 browser WASM,26,1644.5
+time,64,5,2,V2 browser WASM,27,1667.5
+time,64,5,2,V2 browser WASM,28,1534.4000000059605
+time,64,5,2,V2 browser WASM,29,1471.699999988079
+time,64,5,2,V2 browser WASM,30,1398.0
+parallelism,64,3,1,V2 browser WASM,1,514.2000000029802
+parallelism,64,3,1,V2 browser WASM,2,629.2000000029802
+parallelism,64,3,1,V2 browser WASM,3,669.5
+parallelism,64,3,1,V2 browser WASM,4,459.6000000089407
+parallelism,64,3,1,V2 browser WASM,5,458.5
+parallelism,64,3,1,V2 browser WASM,6,460.29999999701977
+parallelism,64,3,1,V2 browser WASM,7,699.5999999940395
+parallelism,64,3,1,V2 browser WASM,8,462.5
+parallelism,64,3,1,V2 browser WASM,9,453.90000000596046
+parallelism,64,3,1,V2 browser WASM,10,453.90000000596046
+parallelism,64,3,1,V2 browser WASM,11,423.59999999403954
+parallelism,64,3,1,V2 browser WASM,12,421.20000000298023
+parallelism,64,3,1,V2 browser WASM,13,414.59999999403954
+parallelism,64,3,1,V2 browser WASM,14,421.40000000596046
+parallelism,64,3,1,V2 browser WASM,15,406.8999999910593
+parallelism,64,3,1,V2 browser WASM,16,402.70000000298023
+parallelism,64,3,1,V2 browser WASM,17,401.20000000298023
+parallelism,64,3,1,V2 browser WASM,18,399.0
+parallelism,64,3,1,V2 browser WASM,19,444.70000000298023
+parallelism,64,3,1,V2 browser WASM,20,432.20000000298023
+parallelism,64,3,1,V2 browser WASM,21,478.79999999701977
+parallelism,64,3,1,V2 browser WASM,22,796.5999999940395
+parallelism,64,3,1,V2 browser WASM,23,704.4000000059605
+parallelism,64,3,1,V2 browser WASM,24,495.09999999403954
+parallelism,64,3,1,V2 browser WASM,25,716.5
+parallelism,64,3,1,V2 browser WASM,26,465.70000000298023
+parallelism,64,3,1,V2 browser WASM,27,469.09999999403954
+parallelism,64,3,1,V2 browser WASM,28,470.09999999403954
+parallelism,64,3,1,V2 browser WASM,29,464.0
+parallelism,64,3,1,V2 browser WASM,30,458.70000000298023
+parallelism,64,3,2,V2 browser WASM,1,459.8999999910593
+parallelism,64,3,2,V2 browser WASM,2,524.7999999970198
+parallelism,64,3,2,V2 browser WASM,3,894.1000000089407
+parallelism,64,3,2,V2 browser WASM,4,691.2000000029802
+parallelism,64,3,2,V2 browser WASM,5,904.0
+parallelism,64,3,2,V2 browser WASM,6,754.1999999880791
+parallelism,64,3,2,V2 browser WASM,7,920.5
+parallelism,64,3,2,V2 browser WASM,8,486.0
+parallelism,64,3,2,V2 browser WASM,9,461.5
+parallelism,64,3,2,V2 browser WASM,10,479.70000000298023
+parallelism,64,3,2,V2 browser WASM,11,459.69999998807907
+parallelism,64,3,2,V2 browser WASM,12,465.80000001192093
+parallelism,64,3,2,V2 browser WASM,13,457.09999999403954
+parallelism,64,3,2,V2 browser WASM,14,462.0
+parallelism,64,3,2,V2 browser WASM,15,508.0
+parallelism,64,3,2,V2 browser WASM,16,606.9000000059605
+parallelism,64,3,2,V2 browser WASM,17,470.09999999403954
+parallelism,64,3,2,V2 browser WASM,18,465.40000000596046
+parallelism,64,3,2,V2 browser WASM,19,463.8999999910593
+parallelism,64,3,2,V2 browser WASM,20,479.0
+parallelism,64,3,2,V2 browser WASM,21,466.79999999701977
+parallelism,64,3,2,V2 browser WASM,22,631.2000000029802
+parallelism,64,3,2,V2 browser WASM,23,456.6000000089407
+parallelism,64,3,2,V2 browser WASM,24,459.69999998807907
+parallelism,64,3,2,V2 browser WASM,25,458.1000000089407
+parallelism,64,3,2,V2 browser WASM,26,459.29999999701977
+parallelism,64,3,2,V2 browser WASM,27,457.0
+parallelism,64,3,2,V2 browser WASM,28,455.5
+parallelism,64,3,2,V2 browser WASM,29,467.30000001192093
+parallelism,64,3,2,V2 browser WASM,30,463.8999999910593
+parallelism,64,3,4,V2 browser WASM,1,458.20000000298023
+parallelism,64,3,4,V2 browser WASM,2,457.29999999701977
+parallelism,64,3,4,V2 browser WASM,3,456.1000000089407
+parallelism,64,3,4,V2 browser WASM,4,465.09999999403954
+parallelism,64,3,4,V2 browser WASM,5,471.90000000596046
+parallelism,64,3,4,V2 browser WASM,6,463.69999998807907
+parallelism,64,3,4,V2 browser WASM,7,689.3000000119209
+parallelism,64,3,4,V2 browser WASM,8,979.7999999970198
+parallelism,64,3,4,V2 browser WASM,9,989.2999999970198
+parallelism,64,3,4,V2 browser WASM,10,472.70000000298023
+parallelism,64,3,4,V2 browser WASM,11,468.29999999701977
+parallelism,64,3,4,V2 browser WASM,12,462.6000000089407
+parallelism,64,3,4,V2 browser WASM,13,459.20000000298023
+parallelism,64,3,4,V2 browser WASM,14,458.3999999910593
+parallelism,64,3,4,V2 browser WASM,15,465.20000000298023
+parallelism,64,3,4,V2 browser WASM,16,467.70000000298023
+parallelism,64,3,4,V2 browser WASM,17,460.0
+parallelism,64,3,4,V2 browser WASM,18,532.5
+parallelism,64,3,4,V2 browser WASM,19,830.4000000059605
+parallelism,64,3,4,V2 browser WASM,20,852.3999999910593
+parallelism,64,3,4,V2 browser WASM,21,741.1000000089407
+parallelism,64,3,4,V2 browser WASM,22,456.29999999701977
+parallelism,64,3,4,V2 browser WASM,23,464.59999999403954
+parallelism,64,3,4,V2 browser WASM,24,849.2000000029802
+parallelism,64,3,4,V2 browser WASM,25,932.4000000059605
+parallelism,64,3,4,V2 browser WASM,26,795.5
+parallelism,64,3,4,V2 browser WASM,27,792.5
+parallelism,64,3,4,V2 browser WASM,28,835.2000000029802
+parallelism,64,3,4,V2 browser WASM,29,567.8999999910593
+parallelism,64,3,4,V2 browser WASM,30,811.0

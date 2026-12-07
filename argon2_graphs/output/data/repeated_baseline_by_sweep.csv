@@ -1,0 +1,7 @@
+version,sweep,m_mib,t,p,mean_ms
+Original version | Python / native C,memory,64,3,2,92.81804666666667
+Original version | Python / native C,time,64,3,2,84.37895666666667
+Original version | Python / native C,parallelism,64,3,2,83.89450333333335
+Improved Rootkey | browser / WebAssembly,memory,64,3,2,428.7600000003974
+Improved Rootkey | browser / WebAssembly,time,64,3,2,511.15
+Improved Rootkey | browser / WebAssembly,parallelism,64,3,2,539.6399999996027

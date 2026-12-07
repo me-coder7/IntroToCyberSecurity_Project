@@ -1,0 +1,23 @@
+{
+  "v1_path": "C:/Users/mohan sai praneeth/Desktop/ICS_Project/version_1",
+  "warmups": 3,
+  "repetitions": 30,
+  "memory_mib": [16, 32, 64, 128, 256],
+  "time_costs": [1, 2, 3, 4, 5],
+  "parallelism": [1, 2, 4],
+  "session_counts": [1, 5, 10, 20],
+  "candidate_count": 1000,
+  "correct_candidate_position": 100,
+  "optional_larger_candidate_lists": false,
+  "master_password": "BenchmarkMasterPassword!2026",
+  "attack_master_password": "BenchmarkPass0100!",
+  "site_username": "benchmark_user",
+  "site_domain": "example.com",
+  "comparison_password_length": 20,
+  "v1_default_password_length": 10,
+  "sweep_parallelism": 2,
+  "single_argon2_max_memory_mib": 256,
+  "execution_concurrency": 1,
+  "attack_deadline_seconds_per_scenario": 300,
+  "notes": "Synthetic only. 1000 candidates are generated; correct MP is at position 100; stop on recovery. No 2500/5000 run: unnecessary to estimate local cost. p is lanes, not a guarantee of concurrent threads in browser WASM."
+}

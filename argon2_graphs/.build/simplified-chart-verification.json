@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source_data_sha256": "0fd344d0f45e7aa6e72c310680d0b8a8a77d65e77bc288f6c007dee40fa12360",
+  "observations_per_point": 30,
+  "plotted_summary_rows": 26,
+  "data_and_error_bars_unchanged": true,
+  "outputs": [
+    "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\Combined_Argon2_Comparison_Simplified.png",
+    "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\svg\\Combined_Argon2_Comparison_Simplified.svg"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "timestamp_utc": "2026-10-22T18:57:03.087236+00:00",
+  "timezone": "UTC; client local zone Asia/Calcutta",
+  "operating_system": "Windows-11-10.0.26300-SP0",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "logical_cpu_count": 16,
+  "physical_cpu_count": 10,
+  "ram_bytes": 16873545728,
+  "python_version": "3.13.7",
+  "python_executable": "C:\\Python313\\python.exe",
+  "node_version": "v24.11.0",
+  "browser": null,
+  "browser_note": "No browser/human/network latency in this compute-only experiment; V2 runs actual JS modules in Node.",
+  "libraries": {
+    "argon2-cffi": "25.1.0",
+    "argon2-cffi-bindings": "26.1.0",
+    "cryptography": "48.0.1",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "psutil": "7.2.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "v2_javascript_dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.4",
+    "hash-wasm": "4.12.0",
+    "@noble/ed25519": "3.0.0"
+  },
+  "git_commit": "3ed6cb99ad96dbf108f75b5e1e73676c6a3951e2",
+  "git_status": "M version_1/frontend/node_modules/.vite/deps/_metadata.json\n?? version_2/",
+  "benchmark_configuration": {
+    "warmup_runs": 3,
+    "measured_runs": 30,
+    "random_seed": 20261023,
+    "memory_values": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "time_cost_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "parallelism_values": [
+      1,
+      2,
+      4
+    ],
+    "paper_baseline": {
+      "memory_mb": 64,
+      "time_cost": 3,
+      "parallelism": 2,
+      "output_bytes": 32
+    },
+    "session_password_counts": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "synthetic_inputs": {
+      "username": "benchmark-user",
+      "domain": "example.com",
+      "master_password": "BenchmarkMasterPassword!2026",
+      "account_salt": "0123456789abcdef0123456789abcdef",
+      "auth_salt_hex": "00112233445566778899aabbccddeeff",
+      "password_length": 20
+    },
+    "test_input_lengths": {
+      "username_utf8": 14,
+      "domain_utf8": 11,
+      "master_password_utf8": 28,
+      "account_salt_utf8": 32,
+      "auth_salt_bytes": 16,
+      "password_characters": 20
+    },
+    "memory_unit": "MiB (1024 KiB); paper's 64 MB implemented as 65536 KiB",
+    "notes": "Fixed public synthetic inputs only. Production configurations remain unchanged. No human, network, biometric or SMS latency is included."
+  },
+  "source_sha256": {
+    "version_1/backend/app/services/original_password_generator.py": "7859ab3774564359a23014e2e0c6809283604be2c70b8bd30e0b0abbb466a600",
+    "version_2/frontend/src/security/aead.js": "8c31ba5b06d7957f8aded749ebe945f757c35ef739b433384df21fac17a6dcc7",
+    "version_2/frontend/src/security/argon2.js": "68c02b82dff96503fc3b8d7be1251f13010fc6af40ede1933db95bda170b596f",
+    "version_2/frontend/src/security/bytes.js": "37bfde62e4b3a5098c3b83f8d509ca3ed3b85626c74a4b2ad4e735aaaf23e62a",
+    "version_2/frontend/src/security/hkdf.js": "68d583a5ed591612b564fb14a27ba1078c011c252d7cb150b5bb7f2e5e044205",
+    "version_2/frontend/src/security/metadataCrypto.js": "03148cf8be052707061a284a02c446c5106ab25eff3ef1ce424340de947f506a",
+    "version_2/frontend/src/security/passwordFormatter.js": "1dd3d60674e50420bced37622ae4156764cd3305c460cdc45fc5147dafe7ebde",
+    "version_2/frontend/src/security/proof.js": "7bfc2f11505af038227ac8891cfb9b05c017588bda313ec1821c9866c29c12c0",
+    "version_2/frontend/src/security/recovery.js": "281cc0c3c6cf3f930566b317e140f1484f18074f87a459bba32da9ab9a006eeb",
+    "version_2/frontend/src/security/rootKey.js": "6649678865245df9b7618c8c5c567a7f61d2933cdb14835014b3d01bb851d476",
+    "version_2/frontend/src/security/siteDerivation.js": "b67c1c4381eb7a8fdb533b293ce8f8de22e193ded30495ab4bfc4685e0a0acca",
+    "version_2/frontend/src/security/webauthn.js": "dc39a8bf6845896f25ad896efd7b55b6873d1aa162593d3633d2ed7898fb36df",
+    "version_2/frontend/src/security/workflows.js": "f9971afb8ac6ac940dc0b76e88a13923d3c16534c2b454d9edd396fe5ad56473",
+    "version_2/benchmarks/scripts/create_notebooks.py": "6c7c5a3ab89bde2460cf77393876ae5af5b292001a050382a318d5e3b8788c5d",
+    "version_2/benchmarks/scripts/lab.py": "95868b0ceced5da944ec438c0c2d7a83215a69a4595d2d27d92df476c2cfca82",
+    "version_2/benchmarks/scripts/v2_worker.mjs": "b8874b688b3edf4546c871e9e1d327927f9fac6e527fd83ede7120c22ce6cda9",
+    "version_2/benchmarks/benchmark_config.json": "83f8078c2e002e03a719492f7084852f93357d9d5e16bd6dcb36272bcad910a8",
+    "version_2/benchmarks/run_all_benchmarks.py": "7d28f929b786000a4b5b3c689bf3ec62b9527952a24af727c6719e779877e62e",
+    "version_2/benchmarks/notebooks/01_argon2_parameter_sweep.ipynb": "81e83583fb72e82de37807787b9e4c193b90df3cda7bfc1c068d9e7a11db2fa0",
+    "version_2/benchmarks/notebooks/02_v1_v2_performance_comparison.ipynb": "0fbbac1859ef220cc4e3208cc577d55d0ba99e6ee5e50a89a665e46bb2fcd647",
+    "version_2/benchmarks/notebooks/03_results_summary.ipynb": "d8eb9095763027b18e3180ba66640cdf76f1a158e8a2729e2d2d9ca2811f1e71"
+  },
+  "peak_memory_measurement": null,
+  "peak_memory_note": "Configured Argon2 memory is reported. No sampled RSS is claimed as an accurate peak.",
+  "execution_plan": "Seeded randomized configuration/operation blocks, 3 sequential warm-ups then 30 sequential measurements per block. Single benchmark process; no intentional concurrent load."
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "run_20261022T185703_057881Z",
+  "started_at": "2026-10-22T18:57:03.059240+00:00",
+  "config": {
+    "warmup_runs": 3,
+    "measured_runs": 30,
+    "random_seed": 20261023,
+    "memory_values": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "time_cost_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "parallelism_values": [
+      1,
+      2,
+      4
+    ],
+    "paper_baseline": {
+      "memory_mb": 64,
+      "time_cost": 3,
+      "parallelism": 2,
+      "output_bytes": 32
+    },
+    "session_password_counts": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "synthetic_inputs": {
+      "username": "benchmark-user",
+      "domain": "example.com",
+      "master_password": "BenchmarkMasterPassword!2026",
+      "account_salt": "0123456789abcdef0123456789abcdef",
+      "auth_salt_hex": "00112233445566778899aabbccddeeff",
+      "password_length": 20
+    },
+    "test_input_lengths": {
+      "username_utf8": 14,
+      "domain_utf8": 11,
+      "master_password_utf8": 28,
+      "account_salt_utf8": 32,
+      "auth_salt_bytes": 16,
+      "password_characters": 20
+    },
+    "memory_unit": "MiB (1024 KiB); paper's 64 MB implemented as 65536 KiB",
+    "notes": "Fixed public synthetic inputs only. Production configurations remain unchanged. No human, network, biometric or SMS latency is included."
+  }
+}

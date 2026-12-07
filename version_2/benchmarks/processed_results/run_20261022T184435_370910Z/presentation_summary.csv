@@ -1,0 +1,15 @@
+Experiment,Paper Baseline Value,Measured Mean,Median,Std Dev,P95,Observation
+Paper Baseline / memory sweep,64 MiB / t=3 / p=2,171.94142,169.52755,36.57625263272181,219.467915,"Independent native Argon2 baseline block; ms, n=30"
+Paper Baseline / time sweep,64 MiB / t=3 / p=2,174.98176,183.9861,36.08497919484143,222.74659499999999,"Independent native Argon2 baseline block; ms, n=30"
+Paper Baseline / parallelism sweep,64 MiB / t=3 / p=2,177.49625333333333,177.22785,27.754923120893572,223.29270499999998,"Independent native Argon2 baseline block; ms, n=30"
+v1_generation,64 MiB / t=3 / p=2,86.93960999999999,86.66135,1.8073299373136982,89.9864,Full generation
+v2_unlock,64 MiB / t=3 / p=2,224.39098666666666,211.75245,33.623740970483354,277.17414499999995,Cryptographic unlock only; excludes human/transport
+v2_generation,64 MiB / t=3 / p=2,0.31898666666666664,0.28935,0.10067923366789212,0.5180649999999999,Already-unlocked root; no timed Argon2
+v1_session / N=1,64 MiB / t=3 / p=2,182.32763333333332,173.0994,28.188696411032076,230.99441,"Actually timed complete session; ms, n=30"
+v1_session / N=5,64 MiB / t=3 / p=2,815.9304566666667,838.3643,116.92009863891191,978.2417949999999,"Actually timed complete session; ms, n=30"
+v1_session / N=10,64 MiB / t=3 / p=2,887.5395133333333,877.7426,30.73432369216847,945.4307949999999,"Actually timed complete session; ms, n=30"
+v1_session / N=20,64 MiB / t=3 / p=2,2364.33133,1845.1786,787.067006409506,3637.36686,"Actually timed complete session; ms, n=30"
+v2_session / N=1,64 MiB / t=3 / p=2,369.6146,368.6435,74.05566070178523,475.89345,"Actually timed complete session; ms, n=30"
+v2_session / N=5,64 MiB / t=3 / p=2,208.21671666666668,206.3561,6.500253571026568,216.671865,"Actually timed complete session; ms, n=30"
+v2_session / N=10,64 MiB / t=3 / p=2,445.13024666666666,450.52575,85.13560462039665,591.0167199999999,"Actually timed complete session; ms, n=30"
+v2_session / N=20,64 MiB / t=3 / p=2,419.92705666666666,421.60425,73.50903054506735,535.39487,"Actually timed complete session; ms, n=30"

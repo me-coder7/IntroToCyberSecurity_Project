@@ -1,0 +1,19 @@
+{
+  "pdf_pages": 26,
+  "viva_questions": 56,
+  "native_equations": 9,
+  "workflow_figures": 3,
+  "tables": 12,
+  "visual_review": "All 26 pages inspected; latest changed pages inspected again; unchanged page images matched prior hashes",
+  "source_presentation_unchanged": true,
+  "files": {
+    "Password_Manager_Teammate_Study_Guide.pdf": {
+      "bytes": 670314,
+      "sha256": "9d7a970b7a604f1de265be01ea4736e2a512608288e9cf1341ef34107ef802e1"
+    },
+    "Password_Manager_Teammate_Study_Guide.docx": {
+      "bytes": 256682,
+      "sha256": "ba258aa65a5576cda2f9bf725443a986d3b54fd5edb88a67c781f88fce5d1da3"
+    }
+  }
+}

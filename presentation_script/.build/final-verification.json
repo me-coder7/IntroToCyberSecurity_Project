@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "pages": 8,
+  "slides": 8,
+  "blank_presenter_fields": 8,
+  "all_pages_visually_inspected": true,
+  "source_deck_unchanged": true,
+  "spoken_words": 1529,
+  "estimated_minutes": 12.2,
+  "files": [
+    {
+      "name": "Password_Manager_Presentation_Script.docx",
+      "bytes": 43712,
+      "sha256": "ebb3ed4d234feae3889bb9783030b2d58f58632bff981b1b269c1881714758ef"
+    },
+    {
+      "name": "Password_Manager_Presentation_Script.pdf",
+      "bytes": 212112,
+      "sha256": "4bcf81bd2d11fb7ad4dcc18a84331c183575077c73ea038df439da8572890f8b"
+    }
+  ]
+}

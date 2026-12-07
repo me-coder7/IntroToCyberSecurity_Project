@@ -1,0 +1,136 @@
+{
+  "source_deck": "C:\\Users\\mohan sai praneeth\\Downloads\\ICS_Password_Manager_Final_7_Slides_Updated.pptx",
+  "source_deck_sha256": "612295798ef849694e3a60f6d8e52f55c544c11d37068abf45dd0ff9511cb3ea",
+  "expected_pages": 8,
+  "slide_count": 8,
+  "total_spoken_words": 1529,
+  "estimated_minutes_at_125_words_per_minute": 12.2,
+  "presenter_assignments": "Blank for the team to divide later",
+  "slides": [
+    {
+      "title": "Dynamic password manager",
+      "cue": "Start with the password-reuse problem. Then point to the conventional-manager diagram and the paper\u2019s regeneration diagram.",
+      "script": [
+        "Hello everyone. Our project is about a dynamic password manager that regenerates website passwords when they are needed.",
+        "People use many online services, and remembering a different, strong password for every account is difficult. Reusing passwords creates another problem: a leak at one service may put other accounts at risk.",
+        "A conventional password manager helps by storing website passwords in an encrypted vault. The paper we selected explores another approach. It retains account information and regenerates the website password using a secret supplied by the user.",
+        "Our reference is A Two Factor Dynamic Password Scheme for Password Manager without Storing Passwords, by Rajarajan and co-authors. We implemented its method as Version 1, studied its limitations, and developed the Rootkey improvement.",
+        "The main improvement is recovery. We want a user to reset a forgotten master password while preserving the website passwords already registered at external services."
+      ],
+      "transition": "First, let us look at how the original paper generates a website password.",
+      "note": "Use the actual slide order. The supplied file contains eight slides despite its filename. Read the Spoken script and Transition aloud; the cues and notes are for rehearsal. Presenter assignments are intentionally blank.",
+      "evidence": "Latest deck, physical slide 1; selected paper; Version 1 and Rootkey source.",
+      "spoken_word_count": 158
+    },
+    {
+      "title": "Original paper password generation",
+      "cue": "Follow the diagram from the four input boxes through concatenation, Argon2id and conversion to the website password.",
+      "script": [
+        "The original method takes four inputs. U is the website username or user ID. D is the domain. M is the master password remembered by the user. S is a random salt created for that account.",
+        "The application joins these values in the order shown and passes the result through Argon2id. Argon2id is a password-based key derivation function. Its memory and processing requirements make each password guess more expensive than a fast hash would.",
+        "The paper reports 64 megabytes of memory, a time cost of three, parallelism of two, and a 256-bit output. Our baseline implements the memory setting as 64 mebibytes.",
+        "Those derived bytes are then converted into characters, using the requested password length. The paper\u2019s default length is ten characters. The generated password is used at the external website and is not retained as a website-password entry by the manager.",
+        "The important property is determinism. The same username, domain, master password, salt and length reproduce the same password. Therefore, the account inputs must remain available and consistent."
+      ],
+      "transition": "Now that the generation method is clear, the next slide shows how a user goes through the complete original workflow.",
+      "note": "Pronounce Argon2id as \u201cArgon two eye dee.\u201d Read the concatenation symbol as \u201cjoined together.\u201d The 256-bit derived output is not a claim that a ten-character website password has 256 bits of entropy. Rootkey uses parallelism 1, so do not describe both implementations\u2019 settings as identical.",
+      "evidence": "Latest deck, physical slide 2; paper Section III; Version 1 original_password_generator.py.",
+      "spoken_word_count": 189
+    },
+    {
+      "title": "Original paper workflow",
+      "cue": "Move left to right through registration, adding a website account, and generating its password. Finish at the salt-replacement note.",
+      "script": [
+        "The original workflow has three main stages.",
+        "First, the user registers or authenticates using a mobile number and an OTP. In our local Version 1 implementation, the development OTP is displayed in the backend terminal. We are not claiming that this demonstration sends a real SMS.",
+        "Second, the user adds a website account by entering the website username and domain. The application creates a random account salt and saves the metadata needed for regeneration.",
+        "Third, the user selects the account and supplies the master password. The manager runs the generation process from the previous slide, and the user copies the resulting password to the website.",
+        "For a website-password change, the original scheme replaces the account salt, derives a new password, and requires the user to update the external website separately.",
+        "Notice the distinction between access and generation. The OTP grants access to the manager, while the master password supplies the generation secret. Passing the OTP does not reconstruct a forgotten master password."
+      ],
+      "transition": "The next slide summarizes the outcomes reported by the paper before we discuss the limitation we chose to improve.",
+      "note": "Version 1 sends M to its FastAPI backend for generation. It has no persisted master-password verifier; a wrong generation-time M normally produces a different output. Website updates remain manual.",
+      "evidence": "Latest deck, physical slide 3; Version 1 main.py, database.py and OTPService.",
+      "spoken_word_count": 181
+    },
+    {
+      "title": "Results reported by the paper",
+      "cue": "Point to the Python prototype and then the four reported properties. Keep the authors\u2019 results separate from our results.",
+      "script": [
+        "The paper presents a Python prototype and describes the properties listed here.",
+        "First, website passwords are generated without keeping website-password entries in the manager\u2019s database. Second, unchanged inputs reproduce the same output. Third, account-specific salts separate the account computations. Fourth, replacing a salt supports generating a new password for an account.",
+        "Mobile OTP is also part of the access-authentication workflow. The generated password must still be set on the actual website by the user.",
+        "These are the qualitative results reported by the authors. They should not be presented as a measured speedup, a cracking-success percentage, or proof that the system prevents every attack.",
+        "Our question was whether we could retain deterministic generation while improving what happens when the user forgets or changes the master password."
+      ],
+      "transition": "That brings us to the original scheme\u2019s main limitation: every website password depends directly on the same remembered master password.",
+      "note": "The paper\u2019s prototype is the authors\u2019 work. The baseline reproduction, Rootkey implementation and later evaluation are our project\u2019s separate evidence.",
+      "evidence": "Latest deck, physical slide 4; paper prototype and Sections III to VI.",
+      "spoken_word_count": 145
+    },
+    {
+      "title": "Limitations of the original scheme",
+      "cue": "Point from the central master password to the different website accounts, then explain the offline-checking condition.",
+      "script": [
+        "The central weakness is the direct dependency on the master password. It appears in every account\u2019s password-generation input.",
+        "If the user forgets that value, the original scheme has no independent recovery method for reproducing the existing website passwords. OTP access alone does not solve this. If the user starts using a different master password, the inputs change, so the generated website passwords normally change as well.",
+        "There is also a conditional offline-guessing risk. Suppose an attacker obtains the username, domain, salt and length, along with one corresponding website password from a separate leak. The attacker can try candidate master passwords, run the same generation process, and compare the outputs.",
+        "Argon2id increases the cost of each guess, but a weak human master password may still be guessed. A known salt is not an extra secret, and a leaked site password does not automatically reveal the master password.",
+        "The scheme also expects users to adopt its generated passwords; it is not a vault for arbitrary user-chosen password entries. Our improvement focuses on recovery and preserving existing outputs when master-password protection changes."
+      ],
+      "transition": "To address this shared dependency, we introduce a random root key that remains stable even when the user resets the master password.",
+      "note": "The absence of a stored M alone does not make recovery impossible in every design. The original scheme lacks an independent recovery mechanism; Rootkey adds one. Offline guessing requires the stated attacker information.",
+      "evidence": "Latest deck, physical slide 5; paper Sections V and VI; baseline and Rootkey threat analysis.",
+      "spoken_word_count": 201
+    },
+    {
+      "title": "Improved version workflow",
+      "cue": "Explain the three columns in order: account setup, normal login, and adding a website account. Pause after explaining the stable root.",
+      "script": [
+        "Our improved design separates the website-generation secret from the human master password. We generate a random 256-bit root key, R, and use that root to derive website passwords.",
+        "During account setup, the application also creates a separate random device secret. It processes the master password with Argon2id and uses HKDF to derive a root-encryption key from the password-derived material and the device secret.",
+        "AES-256-GCM then encrypts R. A separate recovery code derives another key that protects a second encrypted copy of the same R. The user saves that recovery code privately.",
+        "The encrypted root wrappers are stored in browser IndexedDB. A non-extractable browser CryptoKey protects the device secret. The browser CryptoKey and the random byte secret have separate roles; the byte secret participates in the key derivation.",
+        "During normal login, the interface verifies an authenticator code if TOTP is enabled. The browser retrieves the device material, processes the entered master password, derives the primary encryption key, and decrypts R. The unlocked root stays in application memory during the session.",
+        "When adding a website account, the user enters a domain and username, chooses password settings, and creates an account salt. Rootkey uses R and those account inputs through HKDF, HMAC and deterministic formatting to generate the website password.",
+        "The account settings are saved for regeneration, while the generated password itself is not persisted. The master password protects access to R; it is no longer the direct input for every website password."
+      ],
+      "transition": "The next slide shows why keeping this same root allows a master-password reset without changing the existing website passwords.",
+      "note": "Say HKDF and AES-GCM as letters. TOTP is an optional backend gate, not root-key material. Account metadata are plaintext; the database label here refers to browser IndexedDB for the root wrappers. A non-extractable key has not been shown to be hardware-bound.",
+      "evidence": "Latest deck, physical slide 6; Rootkey App.signup, App.signin, crypto.ts and db.ts.",
+      "spoken_word_count": 259
+    },
+    {
+      "title": "Password generation and changes",
+      "cue": "Explain master-password recovery first, then the website-password-change column. Clearly distinguish the two operations.",
+      "script": [
+        "There are two different changes on this slide: changing how the root is protected, and changing a website\u2019s generated password.",
+        "For the implemented recovery flow, the user supplies the recovery code and a new master password. The normal interface also checks TOTP when it is enabled. The application derives the recovery key and decrypts the saved recovery wrapper to obtain the original R.",
+        "It then creates fresh device material, derives a new primary encryption key from the new master password, and encrypts the same R again. The website-account settings remain unchanged. Therefore, the inputs to website generation are unchanged, and the existing website passwords can be reproduced.",
+        "The old human master password is not recovered. We recover the root and give it new protection. Recovery also requires the saved encrypted vault data; the downloaded recovery code alone is not a complete backup.",
+        "For website-password changes, the diagram shows the intended fresh-salt workflow. The current Rootkey save function retains an existing entry\u2019s salt, so explicit salt rotation remains an implementation gap. Saving unchanged settings reproduces the same output. Any external website update must still be completed manually.",
+        "The broader old-key or device-based master-password-change route shown in the diagram is also planned; the path demonstrated by the current application is recovery-code based."
+      ],
+      "transition": "Finally, let us summarize what the implemented prototype demonstrates and the limits of those results.",
+      "note": "Do not claim the slide\u2019s planned routes or salt rotation are already implemented. The code is shown once at setup but is currently reusable, since reset retains its recovery wrapper. New MP rejection of the old MP concerns the updated current primary wrapper, not erasure of stolen old backups.",
+      "evidence": "Latest deck, physical slide 7; Rootkey App.reset, App.save and EntryModal.",
+      "spoken_word_count": 225
+    },
+    {
+      "title": "Implementation results",
+      "cue": "Follow the results bullets, emphasizing recovery continuity. Finish with the project contribution and a concise limitation.",
+      "script": [
+        "Our main result is continuity during recovery. The application recovers and re-encrypts the same root, allowing unchanged website-account settings to reproduce their existing passwords after a master-password reset.",
+        "The old master password is rejected against the updated primary wrapper, while the new master password unlocks it. Normal login also supports TOTP when enabled, together with the master password and browser device material. An authenticator code alone does not decrypt the root.",
+        "The application can download the recovery code, and it regenerates website passwords without persisting them as vault entries. Deterministic generation depends on preserving the same root and effective account settings.",
+        "The retained presentation checks exercise these lifecycle and interface behaviors. They are focused prototype results, not a comprehensive security audit. Browser compromise, recovery-secret theft and loss of local vault data remain important risks.",
+        "Our contribution is separating website-password continuity from the remembered master password. We preserve the generating root while changing its primary protection. That is the improvement demonstrated by this project.",
+        "Thank you. We are ready for your questions."
+      ],
+      "transition": "Pause here and invite questions. If a demonstration is requested, show recovery with a synthetic account and unchanged website settings.",
+      "note": "This is physical slide 8 even though its displayed label is 7. Keep the final claim tied to unchanged account inputs and available vault data. Do not present TOTP as the only unlock factor or claim all stored fields are encrypted.",
+      "evidence": "Latest deck, physical slide 8; retained verification-results.json; Rootkey source and evaluation records.",
+      "spoken_word_count": 171
+    }
+  ]
+}

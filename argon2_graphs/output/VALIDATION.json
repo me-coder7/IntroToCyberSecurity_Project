@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "raw_observations": 780,
+  "configurations": 26,
+  "observations_per_configuration": 30,
+  "summary_statistics_recomputed": 7,
+  "retained_summaries_match": true,
+  "cross_runtime_vector_match": true,
+  "figure_count": 6,
+  "pdf_page_count_expected": 6,
+  "raw_measurements_reused": true,
+  "new_benchmark_run": false,
+  "measurement_date_ist": "24 Oct 2026",
+  "exported_utc": "2026-10-28T18:00:39.529001+00:00",
+  "data_sha256": "12963aadf8cc09bd2755082baeac6897dcdfbdf4873c5446564edd7a8f25e901"
+}

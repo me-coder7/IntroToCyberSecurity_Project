@@ -1,0 +1,228 @@
+{
+  "run_id": "run_20261022T185703_057881Z",
+  "start_timestamp": "2026-10-22T18:57:03.059240+00:00",
+  "finish_timestamp": "2026-10-22T19:00:35.345095+00:00",
+  "success": true,
+  "status": "complete",
+  "benchmark_config": {
+    "warmup_runs": 3,
+    "measured_runs": 30,
+    "random_seed": 20261023,
+    "memory_values": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "time_cost_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "parallelism_values": [
+      1,
+      2,
+      4
+    ],
+    "paper_baseline": {
+      "memory_mb": 64,
+      "time_cost": 3,
+      "parallelism": 2,
+      "output_bytes": 32
+    },
+    "session_password_counts": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "synthetic_inputs": {
+      "username": "benchmark-user",
+      "domain": "example.com",
+      "master_password": "BenchmarkMasterPassword!2026",
+      "account_salt": "0123456789abcdef0123456789abcdef",
+      "auth_salt_hex": "00112233445566778899aabbccddeeff",
+      "password_length": 20
+    },
+    "test_input_lengths": {
+      "username_utf8": 14,
+      "domain_utf8": 11,
+      "master_password_utf8": 28,
+      "account_salt_utf8": 32,
+      "auth_salt_bytes": 16,
+      "password_characters": 20
+    },
+    "memory_unit": "MiB (1024 KiB); paper's 64 MB implemented as 65536 KiB",
+    "notes": "Fixed public synthetic inputs only. Production configurations remain unchanged. No human, network, biometric or SMS latency is included."
+  },
+  "notebooks_executed": [
+    "executed/run_20261022T185703_057881Z/01_argon2_parameter_sweep_EXECUTED.ipynb",
+    "executed/run_20261022T185703_057881Z/02_v1_v2_performance_comparison_EXECUTED.ipynb",
+    "executed/run_20261022T185703_057881Z/03_results_summary_EXECUTED.ipynb"
+  ],
+  "result_files_produced": [
+    "raw_results/run_20261022T185703_057881Z/argon2_memory_sweep.csv",
+    "raw_results/run_20261022T185703_057881Z/argon2_time_sweep.csv",
+    "raw_results/run_20261022T185703_057881Z/argon2_parallelism_sweep.csv",
+    "raw_results/run_20261022T185703_057881Z/v1_v2_operation_latency.csv",
+    "raw_results/run_20261022T185703_057881Z/session_latency.csv",
+    "processed_results/run_20261022T185703_057881Z/argon2_memory_statistics.csv",
+    "processed_results/run_20261022T185703_057881Z/argon2_time_statistics.csv",
+    "processed_results/run_20261022T185703_057881Z/argon2_parallelism_statistics.csv",
+    "processed_results/run_20261022T185703_057881Z/v1_v2_operation_statistics.csv",
+    "processed_results/run_20261022T185703_057881Z/session_statistics.csv",
+    "processed_results/run_20261022T185703_057881Z/presentation_summary.csv"
+  ],
+  "figure_files_produced": [
+    "figures/run_20261022T185703_057881Z/argon2_memory_vs_latency.png",
+    "figures/run_20261022T185703_057881Z/argon2_timecost_vs_latency.png",
+    "figures/run_20261022T185703_057881Z/argon2_parallelism_vs_latency.png",
+    "figures/run_20261022T185703_057881Z/v1_v2_operation_latency.png",
+    "figures/run_20261022T185703_057881Z/session_password_count_vs_total_time.png"
+  ],
+  "environment": {
+    "timestamp_utc": "2026-10-22T18:57:03.087236+00:00",
+    "timezone": "UTC; client local zone Asia/Calcutta",
+    "operating_system": "Windows-11-10.0.26300-SP0",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "logical_cpu_count": 16,
+    "physical_cpu_count": 10,
+    "ram_bytes": 16873545728,
+    "python_version": "3.13.7",
+    "python_executable": "C:\\Python313\\python.exe",
+    "node_version": "v24.11.0",
+    "browser": null,
+    "browser_note": "No browser/human/network latency in this compute-only experiment; V2 runs actual JS modules in Node.",
+    "libraries": {
+      "argon2-cffi": "25.1.0",
+      "argon2-cffi-bindings": "26.1.0",
+      "cryptography": "48.0.1",
+      "numpy": "2.4.0",
+      "pandas": "2.3.3",
+      "matplotlib": "3.10.8",
+      "psutil": "7.2.2",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "ipykernel": "7.4.0"
+    },
+    "v2_javascript_dependencies": {
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "react-router-dom": "7.18.4",
+      "hash-wasm": "4.12.0",
+      "@noble/ed25519": "3.0.0"
+    },
+    "git_commit": "3ed6cb99ad96dbf108f75b5e1e73676c6a3951e2",
+    "git_status": "M version_1/frontend/node_modules/.vite/deps/_metadata.json\n?? version_2/",
+    "benchmark_configuration": {
+      "warmup_runs": 3,
+      "measured_runs": 30,
+      "random_seed": 20261023,
+      "memory_values": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "time_cost_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "parallelism_values": [
+        1,
+        2,
+        4
+      ],
+      "paper_baseline": {
+        "memory_mb": 64,
+        "time_cost": 3,
+        "parallelism": 2,
+        "output_bytes": 32
+      },
+      "session_password_counts": [
+        1,
+        5,
+        10,
+        20
+      ],
+      "synthetic_inputs": {
+        "username": "benchmark-user",
+        "domain": "example.com",
+        "master_password": "BenchmarkMasterPassword!2026",
+        "account_salt": "0123456789abcdef0123456789abcdef",
+        "auth_salt_hex": "00112233445566778899aabbccddeeff",
+        "password_length": 20
+      },
+      "test_input_lengths": {
+        "username_utf8": 14,
+        "domain_utf8": 11,
+        "master_password_utf8": 28,
+        "account_salt_utf8": 32,
+        "auth_salt_bytes": 16,
+        "password_characters": 20
+      },
+      "memory_unit": "MiB (1024 KiB); paper's 64 MB implemented as 65536 KiB",
+      "notes": "Fixed public synthetic inputs only. Production configurations remain unchanged. No human, network, biometric or SMS latency is included."
+    },
+    "source_sha256": {
+      "version_1/backend/app/services/original_password_generator.py": "7859ab3774564359a23014e2e0c6809283604be2c70b8bd30e0b0abbb466a600",
+      "version_2/frontend/src/security/aead.js": "8c31ba5b06d7957f8aded749ebe945f757c35ef739b433384df21fac17a6dcc7",
+      "version_2/frontend/src/security/argon2.js": "68c02b82dff96503fc3b8d7be1251f13010fc6af40ede1933db95bda170b596f",
+      "version_2/frontend/src/security/bytes.js": "37bfde62e4b3a5098c3b83f8d509ca3ed3b85626c74a4b2ad4e735aaaf23e62a",
+      "version_2/frontend/src/security/hkdf.js": "68d583a5ed591612b564fb14a27ba1078c011c252d7cb150b5bb7f2e5e044205",
+      "version_2/frontend/src/security/metadataCrypto.js": "03148cf8be052707061a284a02c446c5106ab25eff3ef1ce424340de947f506a",
+      "version_2/frontend/src/security/passwordFormatter.js": "1dd3d60674e50420bced37622ae4156764cd3305c460cdc45fc5147dafe7ebde",
+      "version_2/frontend/src/security/proof.js": "7bfc2f11505af038227ac8891cfb9b05c017588bda313ec1821c9866c29c12c0",
+      "version_2/frontend/src/security/recovery.js": "281cc0c3c6cf3f930566b317e140f1484f18074f87a459bba32da9ab9a006eeb",
+      "version_2/frontend/src/security/rootKey.js": "6649678865245df9b7618c8c5c567a7f61d2933cdb14835014b3d01bb851d476",
+      "version_2/frontend/src/security/siteDerivation.js": "b67c1c4381eb7a8fdb533b293ce8f8de22e193ded30495ab4bfc4685e0a0acca",
+      "version_2/frontend/src/security/webauthn.js": "dc39a8bf6845896f25ad896efd7b55b6873d1aa162593d3633d2ed7898fb36df",
+      "version_2/frontend/src/security/workflows.js": "f9971afb8ac6ac940dc0b76e88a13923d3c16534c2b454d9edd396fe5ad56473",
+      "version_2/benchmarks/scripts/create_notebooks.py": "6c7c5a3ab89bde2460cf77393876ae5af5b292001a050382a318d5e3b8788c5d",
+      "version_2/benchmarks/scripts/lab.py": "95868b0ceced5da944ec438c0c2d7a83215a69a4595d2d27d92df476c2cfca82",
+      "version_2/benchmarks/scripts/v2_worker.mjs": "b8874b688b3edf4546c871e9e1d327927f9fac6e527fd83ede7120c22ce6cda9",
+      "version_2/benchmarks/benchmark_config.json": "83f8078c2e002e03a719492f7084852f93357d9d5e16bd6dcb36272bcad910a8",
+      "version_2/benchmarks/run_all_benchmarks.py": "7d28f929b786000a4b5b3c689bf3ec62b9527952a24af727c6719e779877e62e",
+      "version_2/benchmarks/notebooks/01_argon2_parameter_sweep.ipynb": "81e83583fb72e82de37807787b9e4c193b90df3cda7bfc1c068d9e7a11db2fa0",
+      "version_2/benchmarks/notebooks/02_v1_v2_performance_comparison.ipynb": "0fbbac1859ef220cc4e3208cc577d55d0ba99e6ee5e50a89a665e46bb2fcd647",
+      "version_2/benchmarks/notebooks/03_results_summary.ipynb": "d8eb9095763027b18e3180ba66640cdf76f1a158e8a2729e2d2d9ca2811f1e71"
+    },
+    "peak_memory_measurement": null,
+    "peak_memory_note": "Configured Argon2 memory is reported. No sampled RSS is claimed as an accurate peak.",
+    "execution_plan": "Seeded randomized configuration/operation blocks, 3 sequential warm-ups then 30 sequential measurements per block. Single benchmark process; no intentional concurrent load."
+  },
+  "git_commit": "3ed6cb99ad96dbf108f75b5e1e73676c6a3951e2",
+  "sha256": {
+    "raw_results/run_20261022T185703_057881Z/argon2_memory_sweep.csv": "b1b95f73f9fcc84bcec9f4d653dc670f4caf49b006a5a189d44a9f06d29fcdde",
+    "raw_results/run_20261022T185703_057881Z/argon2_time_sweep.csv": "f947660d146046cae35a7a135af3d856ff4dcb6e2f08703d3d02119bc4daa70b",
+    "raw_results/run_20261022T185703_057881Z/argon2_parallelism_sweep.csv": "d06474c571b50b5f80d0b15180b10e91fdfef7ea6c49c505a97152f3b1b5c8c0",
+    "raw_results/run_20261022T185703_057881Z/v1_v2_operation_latency.csv": "d7f3f506fa5b99874faeac131cc1640b0ee63ddc667c559fec2e454e263da1dd",
+    "raw_results/run_20261022T185703_057881Z/session_latency.csv": "fe24ea8a5ab441ef7fe36eab59ef6c424a115b233e0c53b0abe8efd9095c774a",
+    "figures/run_20261022T185703_057881Z/argon2_memory_vs_latency.png": "ce927ebf9a0873c511f65b890d95a565a9d44dcd10f143fe5e1d0f1198f36e3a",
+    "figures/run_20261022T185703_057881Z/argon2_timecost_vs_latency.png": "a584e862adedee1ad6d4a674795f26c5d3ee192f84882ed35e73516d6dd0bbe4",
+    "figures/run_20261022T185703_057881Z/argon2_parallelism_vs_latency.png": "8fe0a78e9f394a449b641c452044d4bb92c1f147d0f7101441273e7940090e39",
+    "figures/run_20261022T185703_057881Z/v1_v2_operation_latency.png": "5f8d991a2e54cefbb94d84a5172fa5aee385d1e60f3aaf0fb1b63da4eea04ea0",
+    "figures/run_20261022T185703_057881Z/session_password_count_vs_total_time.png": "79fd75ded767bb712118744ab5e2254bb0941a6eedfac3bf19d9bba2a2068440",
+    "processed_results/run_20261022T185703_057881Z/argon2_memory_statistics.csv": "d2bd87ba5c351995216c0f4aac2dd874270ccdff1de7022b333373f43bcec525",
+    "processed_results/run_20261022T185703_057881Z/argon2_time_statistics.csv": "2e4a6cd9f8b4d4bd57586c6cb31d38e9ef8f7a157f9b13d7c41679a5bf9d176d",
+    "processed_results/run_20261022T185703_057881Z/argon2_parallelism_statistics.csv": "355c665d849ed07674051f70b7b4cfa50a969bd91d2c7552898de942c4e66480",
+    "processed_results/run_20261022T185703_057881Z/v1_v2_operation_statistics.csv": "1966ba3bb2d291dd2150345638e568d3afc65af38991202bea41687f057536ad",
+    "processed_results/run_20261022T185703_057881Z/session_statistics.csv": "cf59ddcb4e787bdcf983a89b254b4f339f7af3ccf905c94acf9f38b1090d179a",
+    "processed_results/run_20261022T185703_057881Z/presentation_summary.csv": "29b90809f79556a45f38bb683428f5e1c69f44bc1144f9cb830bb392a0752521",
+    "executed/run_20261022T185703_057881Z/01_argon2_parameter_sweep_EXECUTED.ipynb": "6dde4e3da522919450c41c3063f3d71cb986d79ad8217d203121c937e913df94",
+    "executed/run_20261022T185703_057881Z/02_v1_v2_performance_comparison_EXECUTED.ipynb": "20de9a2d522542f2e5e03dcc30f9cccf1a8817a3f40b1e606c6533aca2a793a7",
+    "executed/run_20261022T185703_057881Z/03_results_summary_EXECUTED.ipynb": "72223d5e6f6d50afff0c365ac4eab0632c6c80bd9d575635cd8eb1cb2878a61b",
+    "raw_results/run_20261022T185703_057881Z/environment.json": "def49877f063603702ab390fe7aaa0c3a62bde098685afb06f8891baf17395bc",
+    "raw_results/run_20261022T185703_057881Z/benchmark_config.json": "6bea37612765a29267289606795a1987d8c487e63fb59cdf2ec10f132fc2b039",
+    "raw_results/run_20261022T185703_057881Z/sweep_plan.json": "e210fedd981e98f1abd5a0504f1b22b97c5121d5555a674a86b679d72593d61b",
+    "raw_results/run_20261022T185703_057881Z/comparison_plan.json": "b369cac1aca811300ff278e559269e8e08ca230f863dd4b791f82c117b473fa9",
+    "processed_results/run_20261022T185703_057881Z/BENCHMARK_RESULTS.md": "47ac779842346d6684b228ac85e9bb1dc6d88fc09fe3e7c43ecb90d4a3db8691"
+  }
+}

@@ -1,0 +1,7 @@
+import { NavLink, Link } from 'react-router-dom';
+import { Brand, Icon } from './ui.jsx';
+import { Button } from './components.jsx';
+export default function Sidebar({ session, onLogout, onNavigate = () => {} }) {
+  const item = (to, icon, label) => <NavLink to={to} end={to === '/accounts'} onClick={onNavigate}><Icon name={icon} />{label}</NavLink>;
+  return <div className="sidebar-content"><Link to="/accounts" className="brand-link" onClick={onNavigate} aria-label="rootkey home"><Brand /></Link><p className="nav-label">WORKSPACE</p><nav aria-label="Workspace">{item('/accounts', 'grid', 'Vault')}{item('/security', 'shield', 'Security')}<Link to="/accounts?add=1" onClick={onNavigate}><Icon name="plus" />Add account</Link></nav><p className="nav-label">RESEARCH</p><nav aria-label="Research">{item('/research', 'trace', 'Crypto Trace')}{item('/benchmarks', 'chart', 'Benchmarks')}{item('/comparison', 'compare', 'Comparison')}</nav><div className="sidebar-bottom"><div className="sidebar-note"><Icon name="lock" /><strong>Derived, never stored.</strong><p>Your vault saves encrypted account details. Passwords are generated when needed.</p><Link to="/change-master" onClick={onNavigate}>Change master password <Icon name="arrow" size={15} /></Link></div><div className="profile"><span className="avatar">{session.handle.slice(0, 1).toUpperCase()}</span><div><strong>{session.handle}</strong><small>Personal vault · Version 2</small></div><Button kind="icon" aria-label="Log out" title="Log out" onClick={onLogout}><Icon name="logout" /></Button></div></div></div>;
+}

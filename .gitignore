@@ -1,0 +1,47 @@
+# Python environments, vendored dependencies, and caches
+**/.venv/
+**/venv/
+**/.deps/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.py[cod]
+**/.jupyter/
+**/.ipynb_checkpoints/
+
+# Node dependencies, Vite builds, and Playwright outputs
+**/node_modules/
+**/dist/
+**/playwright-report/
+**/test-results/
+
+# Local databases, keys, runtime artifacts, and private environment files
+**/.env
+**/.env.*
+!**/.env.example
+!tools/share.env.example
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite3
+**/*.key
+**/*.pem
+**/.runtime/
+**/tests/runtime/*
+!**/tests/runtime/.gitkeep
+version_2/backend/version_2/
+UI_reference_friend/**/.local/
+
+# Local share/temp packaging and redundant archives
+share/
+tmp/
+*.zip
+**/*.zip
+
+# Intermediate build caches and document page-render previews
+version_2/presentation/.build/
+report/.build/render/
+study_guide/.build/render/
+presentation_script/.build/render/
+argon2_graphs/.build/render/

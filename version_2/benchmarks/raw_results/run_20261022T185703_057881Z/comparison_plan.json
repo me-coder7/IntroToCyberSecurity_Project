@@ -1,0 +1,41 @@
+{
+  "operations": [
+    "v2_unlock",
+    "v1_generation",
+    "v2_generation"
+  ],
+  "sessions": [
+    [
+      "v2_session",
+      5
+    ],
+    [
+      "v1_session",
+      10
+    ],
+    [
+      "v1_session",
+      20
+    ],
+    [
+      "v2_session",
+      20
+    ],
+    [
+      "v1_session",
+      1
+    ],
+    [
+      "v2_session",
+      10
+    ],
+    [
+      "v1_session",
+      5
+    ],
+    [
+      "v2_session",
+      1
+    ]
+  ]
+}

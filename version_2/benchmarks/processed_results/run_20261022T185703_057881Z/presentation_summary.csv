@@ -1,0 +1,15 @@
+Experiment,Paper Baseline Value,Measured Mean,Median,Std Dev,P95,Observation
+Paper Baseline / memory sweep,64 MiB / t=3 / p=2,91.19719333333333,85.38505,13.479688565263878,119.28111499999997,"Independent native Argon2 baseline block; ms, n=30"
+Paper Baseline / time sweep,64 MiB / t=3 / p=2,83.09655666666666,82.92355,1.4018463243248125,85.28896,"Independent native Argon2 baseline block; ms, n=30"
+Paper Baseline / parallelism sweep,64 MiB / t=3 / p=2,84.6469,83.6977,3.0908291883771475,89.681445,"Independent native Argon2 baseline block; ms, n=30"
+v1_generation,64 MiB / t=3 / p=2,86.24203000000001,84.8221,5.290651528625263,91.89394999999999,Full generation
+v2_unlock,64 MiB / t=3 / p=2,208.61598999999998,201.62635,24.66557065806156,272.01182499999993,Cryptographic unlock only; excludes human/transport
+v2_generation,64 MiB / t=3 / p=2,0.36107333333333336,0.35805,0.11863748588650748,0.576295,Already-unlocked root; no timed Argon2
+v1_session / N=1,64 MiB / t=3 / p=2,97.63949666666667,94.57499999999999,9.831995484675435,117.63191499999999,"Actually timed complete session; ms, n=30"
+v1_session / N=5,64 MiB / t=3 / p=2,500.5218833333334,492.2373,36.87002958443753,552.683625,"Actually timed complete session; ms, n=30"
+v1_session / N=10,64 MiB / t=3 / p=2,947.89865,956.3488,63.59016927788039,1042.291015,"Actually timed complete session; ms, n=30"
+v1_session / N=20,64 MiB / t=3 / p=2,1842.7124533333333,1830.2403,94.00182998974651,1981.8393099999998,"Actually timed complete session; ms, n=30"
+v2_session / N=1,64 MiB / t=3 / p=2,230.43532666666667,224.2775,24.513895444054242,284.80913999999996,"Actually timed complete session; ms, n=30"
+v2_session / N=5,64 MiB / t=3 / p=2,209.31124666666668,206.82255,12.644988135218481,237.008185,"Actually timed complete session; ms, n=30"
+v2_session / N=10,64 MiB / t=3 / p=2,230.56824666666668,225.55835000000002,24.81231270393284,276.91745499999996,"Actually timed complete session; ms, n=30"
+v2_session / N=20,64 MiB / t=3 / p=2,233.85838,229.71245,23.399510775145234,271.8090449999999,"Actually timed complete session; ms, n=30"

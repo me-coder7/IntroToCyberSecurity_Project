@@ -1,0 +1,265 @@
+run_id,experiment,memory_mb,time_cost,parallelism,output_bytes,paper_baseline,python_version,argon2_library_version,operation,password_count,block_order,runtime,timer,timestamp,duration_ms,run_number,phase
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:16.746Z,200.6022,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:16.947Z,204.912,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:17.152Z,204.2192,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:17.356Z,200.7157,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:17.557Z,203.0025,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:17.760Z,211.1793,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:17.971Z,206.4188,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:18.177Z,205.4691,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:18.383Z,211.6629,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:18.594Z,205.4129,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:18.800Z,205.9929,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:19.006Z,206.2031,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:19.212Z,206.2934,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:19.418Z,200.2717,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:19.619Z,210.7081,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:19.829Z,223.898,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:20.053Z,199.3107,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:20.253Z,212.4421,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:20.465Z,216.0586,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:20.681Z,212.7832,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:20.894Z,204.625,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:21.099Z,203.9952,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:21.303Z,197.6034,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:21.500Z,204.065,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:21.704Z,199.9085,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:21.904Z,207.7673,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:22.112Z,200.6839,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:22.313Z,216.2401,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:22.529Z,210.1527,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:22.739Z,214.3596,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:22.953Z,216.0089,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:23.169Z,217.0086,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,5,0,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:46:23.386Z,216.2603,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:23.639755+00:00,1011.9711,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:24.651746+00:00,871.1422,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:25.522912+00:00,859.3137,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:26.382252+00:00,881.7299,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:27.264006+00:00,857.8531,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:28.121882+00:00,868.0544,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:28.989959+00:00,856.4402,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:29.846421+00:00,860.6618,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:30.707105+00:00,927.1981,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:31.634326+00:00,917.4064,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:32.551761+00:00,898.9412,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:33.450737+00:00,878.4139,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:34.329173+00:00,956.4652,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:35.285661+00:00,896.823,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:36.182508+00:00,864.6181,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:37.047149+00:00,870.0731,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:37.917253+00:00,853.4897,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:38.770774+00:00,877.0491,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:39.647845+00:00,896.5738,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:40.544441+00:00,862.0619,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:41.406526+00:00,857.4447,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:42.263997+00:00,931.9443,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:43.195970+00:00,976.8535,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:44.172853+00:00,894.2972,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:45.067174+00:00,871.599,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:45.938797+00:00,877.0713,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:46.815892+00:00,893.3074,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:47.709223+00:00,861.165,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:48.570410+00:00,865.1978,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:49.435635+00:00,903.8205,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:50.339478+00:00,885.342,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:51.224852+00:00,917.237,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,10,1,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:52.142129+00:00,867.0528,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:53.043339+00:00,1819.9169,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:54.863275+00:00,1776.3111,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:56.639610+00:00,1727.743,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:46:58.367377+00:00,1798.3635,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:00.165771+00:00,1730.4527,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:01.896252+00:00,1765.3029,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:03.661581+00:00,1737.2585,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:05.398863+00:00,1714.8015,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:07.113688+00:00,1737.7113,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:08.851420+00:00,1766.1711,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:10.617613+00:00,1853.4828,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:12.471118+00:00,1723.9455,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:14.195087+00:00,1731.2631,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:15.926377+00:00,1723.4819,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:17.649890+00:00,1990.7296,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:19.640643+00:00,1730.3275,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:21.370993+00:00,1779.9655,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:23.150985+00:00,1836.8744,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:24.987884+00:00,1900.6593,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:26.888568+00:00,1735.7245,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:28.624315+00:00,1714.7846,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:30.339125+00:00,2172.9898,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:32.512142+00:00,2823.6549,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:35.335829+00:00,3607.8331,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:38.943695+00:00,3260.3439,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:42.204066+00:00,3183.9416,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:45.388036+00:00,3595.275,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:48.983340+00:00,2948.7797,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:51.932152+00:00,3630.0776,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:55.562260+00:00,3422.4395,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:47:58.984731+00:00,3643.3308,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:02.628091+00:00,2964.0015,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,20,2,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:05.592121+00:00,3705.9723,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:09.381Z,367.5566,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:09.749Z,481.7851,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:10.231Z,383.5459,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:10.614Z,382.3538,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:10.996Z,500.123,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:11.497Z,481.4015,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:11.978Z,376.3187,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:12.354Z,341.1758,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:12.696Z,415.144,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:13.111Z,537.8894,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:13.649Z,398.5065,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:14.047Z,546.6912,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:14.594Z,424.4347,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:15.018Z,469.3521,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:15.488Z,491.0621,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:15.979Z,532.346,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:16.511Z,515.9109,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:17.027Z,462.5887,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:17.490Z,456.5013,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:17.946Z,435.4482,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:18.382Z,439.4277,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:18.821Z,315.0506,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:19.136Z,299.7711,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:19.436Z,338.2392,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:19.774Z,329.0472,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:20.103Z,333.9585,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:20.437Z,497.9643,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:20.935Z,427.6447,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:21.363Z,406.8789,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:21.770Z,334.5723,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:22.104Z,362.6509,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:22.467Z,326.5846,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,20,3,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:22.794Z,418.7738,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:23.374299+00:00,211.2656,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:23.585599+00:00,192.8547,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:23.778484+00:00,194.4473,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:23.972965+00:00,169.9563,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.142960+00:00,151.0834,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.294071+00:00,185.4796,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.479579+00:00,193.7203,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.673333+00:00,152.7537,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.826120+00:00,156.3121,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:24.982472+00:00,194.4864,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:25.176995+00:00,135.4775,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:25.312502+00:00,160.2981,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:25.472834+00:00,165.7016,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:25.638564+00:00,174.3887,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:25.812983+00:00,232.3445,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.045366+00:00,163.4905,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.208892+00:00,216.7164,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.425638+00:00,172.595,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.598264+00:00,212.9272,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.811219+00:00,161.0473,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:26.972297+00:00,206.6892,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:27.179018+00:00,169.4805,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:27.348525+00:00,165.1594,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:27.513711+00:00,186.2925,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:27.700030+00:00,264.679,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:27.964735+00:00,202.6634,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:28.168018+00:00,229.3443,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:28.397399+00:00,173.209,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:28.570636+00:00,173.4494,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:28.744112+00:00,169.9333,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:28.914073+00:00,196.2833,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:29.110383+00:00,160.8773,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,1,4,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:29.271295+00:00,172.9898,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:29.538Z,305.1299,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:29.843Z,382.3418,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:30.226Z,486.2438,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:30.712Z,474.0173,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:31.186Z,454.8729,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:31.641Z,325.3624,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:31.966Z,332.7244,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:32.299Z,639.1178,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:32.938Z,446.1786,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:33.384Z,548.8584,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:33.933Z,484.0959,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:34.417Z,619.2976,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:35.037Z,473.7111,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:35.510Z,418.4611,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:35.929Z,458.6626,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:36.387Z,422.6744,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:36.810Z,466.3551,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:37.277Z,374.7196,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:37.651Z,426.237,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:38.078Z,311.9784,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:38.389Z,360.4661,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:38.750Z,347.4231,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:39.097Z,552.7795,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:39.650Z,523.4338,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:40.174Z,478.7237,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:40.652Z,427.0355,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:41.080Z,325.6015,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:41.405Z,464.5686,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:41.870Z,556.4512,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:42.426Z,473.3134,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:42.900Z,434.0476,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:43.334Z,371.8204,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,10,5,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:48:43.705Z,360.9184,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:44.193775+00:00,852.493,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:45.046312+00:00,915.1411,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:45.961506+00:00,1016.5162,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:46.978061+00:00,961.7974,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:47.939891+00:00,749.8474,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:48.689766+00:00,628.8358,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:49.318655+00:00,596.5452,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:49.915270+00:00,643.1401,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:50.558440+00:00,884.8219,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:51.443296+00:00,991.6963,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:52.435039+00:00,952.6386,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:53.387720+00:00,844.0944,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:54.231852+00:00,943.9151,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:55.175794+00:00,831.395,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:56.007216+00:00,683.392,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:56.690641+00:00,776.7713,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:57.467445+00:00,653.9513,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:58.121435+00:00,676.7302,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:58.798193+00:00,865.4032,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:48:59.663624+00:00,905.8063,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:00.569473+00:00,880.5306,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:01.450032+00:00,904.3077,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:02.354367+00:00,911.4035,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:03.265799+00:00,731.0414,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:03.996871+00:00,775.2667,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:04.772165+00:00,1047.5571,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:05.819750+00:00,712.2153,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:06.531994+00:00,839.3556,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:07.371378+00:00,837.373,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:08.208779+00:00,894.3685,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:09.103174+00:00,848.0489,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:09.951263+00:00,740.5431,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v1_session,5,6,CPython / native argon2-cffi,time.perf_counter_ns,2026-10-22T18:49:10.691835+00:00,765.1208,30,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:11.553Z,400.7309,1,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:11.954Z,364.5652,2,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:12.319Z,358.0014,3,warmup
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:12.677Z,363.624,1,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:13.040Z,480.1329,2,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:13.521Z,415.4565,3,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:13.936Z,461.4993,4,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:14.398Z,439.4632,5,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:14.837Z,373.663,6,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:15.211Z,429.3982,7,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:15.640Z,377.1829,8,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:16.017Z,528.464,9,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:16.546Z,436.7257,10,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:16.983Z,470.7119,11,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:17.453Z,408.5853,12,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:17.862Z,321.1522,13,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:18.183Z,419.3091,14,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:18.602Z,349.0821,15,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:18.952Z,379.8409,16,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:19.331Z,362.4586,17,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:19.694Z,427.5349,18,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:20.121Z,311.2321,19,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:20.433Z,285.5411,20,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:20.718Z,288.3235,21,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:21.007Z,290.8877,22,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:21.297Z,286.5981,23,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:21.584Z,290.7903,24,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:21.875Z,290.0861,25,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:22.165Z,285.145,26,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:22.450Z,283.3587,27,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:22.734Z,286.7099,28,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:23.020Z,291.1484,29,measured
+run_20261022T184435_370910Z,session_comparison,64,3,2,32,True,3.13.7,25.1.0,v2_session,1,7,Node / hash-wasm + WebCrypto,process.hrtime.bigint,2026-10-22T18:49:23.311Z,454.3324,30,measured

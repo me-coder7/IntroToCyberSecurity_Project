@@ -1,0 +1,377 @@
+{
+  "docx": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\study_guide\\output\\Password_Manager_Teammate_Study_Guide.docx",
+  "planned_pages": [
+    "",
+    "1 Foundations",
+    "2 The original scheme",
+    "Version 1 from registration to password change",
+    "3 The weakness we address",
+    "4 Rootkey architecture and keys",
+    "5 Setup and normal login",
+    "6 Website password generation",
+    "7 Recovery and password continuity",
+    "8 Storage and attacker knowledge",
+    "9 TOTP and the backend",
+    "10 Results and fair comparisons",
+    "11 Speaking notes for slides 1 to 4",
+    "Speaking notes for slides 5 to 8",
+    "12 Precise claims and remaining limits",
+    "13 Running both implementations",
+    "Demo rehearsal and troubleshooting",
+    "14 Viva questions about the basics",
+    "Viva questions about the original scheme",
+    "Viva questions about the improved key hierarchy",
+    "Viva questions about generation and recovery",
+    "Viva questions about security boundaries",
+    "Viva questions about implementation and evidence",
+    "Viva questions for difficult follow ups",
+    "15 Final revision sheet",
+    "16 Sources and code map"
+  ],
+  "question_count": 56,
+  "questions": [
+    {
+      "number": 1,
+      "question": "What is this project about?",
+      "answer": "We compare a deterministic password-manager baseline with a stable-root-key improvement. Both regenerate website passwords. Our improvement separates their generating root from the remembered master password, allowing recovery to preserve existing website outputs.",
+      "planned_page": 18
+    },
+    {
+      "number": 2,
+      "question": "Why use a password manager at all?",
+      "answer": "It reduces the burden of handling different credentials for different services. Our project studies regeneration instead of stored website-password entries, while recognizing that the generation secrets and metadata still need protection.",
+      "planned_page": 18
+    },
+    {
+      "number": 3,
+      "question": "What does deterministic generation mean?",
+      "answer": "The same effective secret, account inputs, policy and algorithm produce the same string. Random roots and salts can be generated at setup and then retained as fixed inputs for deterministic later use.",
+      "planned_page": 18
+    },
+    {
+      "number": 4,
+      "question": "How is hashing different from encryption?",
+      "answer": "A hash is designed as a one-way digest computation. Encryption is reversible with a key. We derive key material with a KDF and encrypt root wrappers with AES-GCM; we do not decrypt a hash to recover MP.",
+      "planned_page": 18
+    },
+    {
+      "number": 5,
+      "question": "Is Base64 or Base32 encryption?",
+      "answer": "No. They encode bytes into textual representations and can be decoded without a secret. Rootkey uses Base32 for the recovery code and Base64 for stored byte values such as salts, IVs and ciphertext.",
+      "planned_page": 18
+    },
+    {
+      "number": 6,
+      "question": "What is the difference between authentication and encryption?",
+      "answer": "Authentication checks an access claim; encryption protects data using a key. A backend OTP approval is distinct from decrypting R. The current TOTP result is not cryptographically bound to the root-decryption function.",
+      "planned_page": 18
+    },
+    {
+      "number": 7,
+      "question": "Does not storing generated passwords mean nothing sensitive is stored?",
+      "answer": "No. Roots are encrypted, a device CryptoKey is persisted, and account metadata are retained. Generated passwords also exist transiently in memory and may enter a clipboard. The browser remains a sensitive execution environment.",
+      "planned_page": 18
+    },
+    {
+      "number": 8,
+      "question": "What is our main contribution in one sentence?",
+      "answer": "We preserve a random root during master-password recovery and re-encrypt it under new protection, so unchanged website-account settings continue to regenerate the same passwords.",
+      "planned_page": 18
+    },
+    {
+      "number": 9,
+      "question": "What are U D M S and L?",
+      "answer": "U is the website username or user ID, D is the domain, M is the master password, S is the account salt, and L is the requested length. Preserve all effective inputs to reproduce a baseline password.",
+      "planned_page": 19
+    },
+    {
+      "number": 10,
+      "question": "Why is a different salt used for each account?",
+      "answer": "It separates account computations and reduces direct reuse of precomputed work across identical secrets. A saved salt is not itself a password; once disclosed, it does not provide independent secret entropy.",
+      "planned_page": 19
+    },
+    {
+      "number": 11,
+      "question": "What exact Argon2id settings did Version 1 use?",
+      "answer": "The Python baseline uses 65,536 KiB of memory, time cost 3, parallelism 2 and a 32-byte output. Its account salt starts as 16 random bytes stored as hexadecimal text.",
+      "planned_page": 19
+    },
+    {
+      "number": 12,
+      "question": "Why Argon2id rather than a fast hash directly on M?",
+      "answer": "A password KDF deliberately increases the cost of testing each human-password guess, including memory cost. Version 1 uses Argon2id for each generation. This slows guessing but does not guarantee protection for every weak M.",
+      "planned_page": 19
+    },
+    {
+      "number": 13,
+      "question": "What happens if the baseline user enters a wrong M?",
+      "answer": "The baseline has no persisted master-password verifier. A different M generally generates a different password, rather than triggering a remembered-M rejection. That output will not match the credential previously set on the website.",
+      "planned_page": 19
+    },
+    {
+      "number": 14,
+      "question": "Can mobile OTP recover a forgotten baseline M?",
+      "answer": "No. The baseline OTP grants manager access, while M supplies generation input. Authentication does not reconstruct the missing derivation secret. The paper lists secure recovery as future work.",
+      "planned_page": 19
+    },
+    {
+      "number": 15,
+      "question": "How does Version 1 change a website password?",
+      "answer": "It creates a fresh site salt, replaces the old saved salt and derives a new output. The user must update the external website separately. The baseline has no rollback or external-update confirmation.",
+      "planned_page": 19
+    },
+    {
+      "number": 16,
+      "question": "Did we reproduce every printed paper example exactly?",
+      "answer": "The generator follows the described stages, but low-level salt/encoding details are ambiguous. Version 1 documents UTF-8 concatenation and a textual-salt API interpretation. We do not present the paper\u2019s worked output as a verified test vector.",
+      "planned_page": 19
+    },
+    {
+      "number": 17,
+      "question": "What is R and how is it generated?",
+      "answer": "R is an independent random 32-byte root generated with Web Crypto randomness at signup. It is the stable secret for website derivation. It is not computed from the human MP.",
+      "planned_page": 20
+    },
+    {
+      "number": 18,
+      "question": "Why not generate R deterministically from MP?",
+      "answer": "That would retain the dependency we want to remove: changing MP would change R and therefore site outputs. A separately random R can instead remain fixed while we replace its encrypted primary protection.",
+      "planned_page": 20
+    },
+    {
+      "number": 19,
+      "question": "What is the difference between dk and kd?",
+      "answer": "dk is a non-extractable browser AES CryptoKey. It encrypts the separate random byte secret kd. During unlock, dk unwraps kd, and kd enters the primary HKDF operation. They are distinct values and roles.",
+      "planned_page": 20
+    },
+    {
+      "number": 20,
+      "question": "What does non-extractable mean?",
+      "answer": "The API does not permit exporting the raw key through export operations. Code with permitted origin access can still invoke its encryption or decryption operations. We have not established hardware binding or immunity to browser compromise.",
+      "planned_page": 20
+    },
+    {
+      "number": 21,
+      "question": "Why use HKDF after Argon2id?",
+      "answer": "The code uses HKDF-SHA256 to derive account/purpose-specific encryption keys from the MP-derived material and secret kd. Argon2id handles human-password processing; HKDF provides the next context-specific derivation stage.",
+      "planned_page": 20
+    },
+    {
+      "number": 22,
+      "question": "Why are primary and recovery contexts different?",
+      "answer": "They distinguish the purposes of otherwise similar derivation and encryption operations. The code also authenticates user/purpose information as root-wrapper AAD, reducing accidental or malicious interchange across these contexts.",
+      "planned_page": 20
+    },
+    {
+      "number": 23,
+      "question": "What does AES-GCM contribute?",
+      "answer": "It encrypts the root and authenticates the protected data and associated context. The code uses fresh 12-byte IVs and 128-bit tags. Wrong keys or tested modifications fail decryption. IVs must not be reused under the same key.",
+      "planned_page": 20
+    },
+    {
+      "number": 24,
+      "question": "Are the two root wrappers two different roots?",
+      "answer": "No. They encrypt the same R through independent primary and recovery protection. Replacing the primary wrapper after recovery does not require replacing the generating root or each website password.",
+      "planned_page": 20
+    },
+    {
+      "number": 25,
+      "question": "Exactly what generates a Rootkey website password?",
+      "answer": "passwordFor uses R, normalized domain, username and account salt to derive HKDF/HMAC material. Saved length and selected character classes control deterministic formatting. The MP is used to unlock R, not supplied to passwordFor.",
+      "planned_page": 21
+    },
+    {
+      "number": 26,
+      "question": "Does Rootkey guarantee a symbol digit uppercase and lowercase letter?",
+      "answer": "No. Enabling a class adds its characters to the allowed alphabet. It does not require that class to occur in every output. Websites demanding mandatory inclusion need a stronger deterministic formatting policy.",
+      "planned_page": 21
+    },
+    {
+      "number": 27,
+      "question": "What is the purpose of rejection sampling?",
+      "answer": "It avoids modulo bias when converting bytes to alphabet positions. Some byte values are rejected so accepted positions have equal mapping counts. This explains the formatting step, not a claim of measured password entropy.",
+      "planned_page": 21
+    },
+    {
+      "number": 28,
+      "question": "Why do website passwords stay the same after MP reset?",
+      "answer": "Recovery obtains the same R and preserves account inputs and policy. New MP changes primary root protection. Since website generation receives unchanged R and effective account settings, its deterministic output remains unchanged.",
+      "planned_page": 21
+    },
+    {
+      "number": 29,
+      "question": "Can I recover using only the downloaded recovery code?",
+      "answer": "No. You also need the saved encrypted recovery wrapper and account data. If browser site data were deleted, the code alone cannot recreate the original random R or lost salts and policies.",
+      "planned_page": 21
+    },
+    {
+      "number": 30,
+      "question": "Is the recovery code a six-digit OTP?",
+      "answer": "No. It encodes 32 random bytes as grouped Base32 text. The TOTP is a short, time-dependent authentication code. They have separate purposes; TOTP does not become root-encryption key material.",
+      "planned_page": 21
+    },
+    {
+      "number": 31,
+      "question": "Is the recovery code single-use or rotated after reset?",
+      "answer": "It is shown once at setup, but current reset retains the recovery wrapper and code. It is reusable, not a consumed one-time token. Rotation would require an explicit implementation and replacement-code handling.",
+      "planned_page": 21
+    },
+    {
+      "number": 32,
+      "question": "Can our current interface change MP using just the old MP?",
+      "answer": "The implemented App.reset uses the recovery code and saved recovery wrapper, plus normal TOTP verification when enabled. A separate old-MP or registered-device change route appears in the intended workflow but is not implemented.",
+      "planned_page": 21
+    },
+    {
+      "number": 33,
+      "question": "Can an attacker test master-password guesses offline?",
+      "answer": "For V1, metadata plus a known site output provides a check. For Rootkey, usable device material plus primary ciphertext enables a decryption check. TOTP rate limiting does not apply to those offline computations.",
+      "planned_page": 22
+    },
+    {
+      "number": 34,
+      "question": "What if the attacker steals only backend SQLite?",
+      "answer": "It contains registration, encrypted TOTP seeds and counters, not the browser root vault. The adjacent server key changes the seed-confidentiality outcome if also stolen. Backend theft and full browser-profile compromise are different cases.",
+      "planned_page": 22
+    },
+    {
+      "number": 35,
+      "question": "What if both recovery code and recovery ciphertext are stolen?",
+      "answer": "The attacker can derive the recovery key and recover R through the offline crypto path without guessing MP. Protecting the recovery secret is therefore essential. A normal-interface TOTP condition does not prevent that offline operation.",
+      "planned_page": 22
+    },
+    {
+      "number": 36,
+      "question": "Why is the server key beside SQLite a limitation?",
+      "answer": "The seed ciphertext is encrypted, but theft of the whole directory also supplies its encryption key. This protects against a narrower database-only disclosure, not the combined directory compromise.",
+      "planned_page": 22
+    },
+    {
+      "number": 37,
+      "question": "Can malicious JavaScript defeat the protection?",
+      "answer": "Malicious same-origin code can potentially invoke available browser keys, observe entered MP or read an unlocked R. Encryption at rest does not protect against a fully compromised execution environment.",
+      "planned_page": 22
+    },
+    {
+      "number": 38,
+      "question": "Are account domains and usernames encrypted?",
+      "answer": "No. Current Rootkey entries retain plaintext metadata including domain, username, salt and policy. Do not describe the application as encrypting every field or as providing metadata confidentiality.",
+      "planned_page": 22
+    },
+    {
+      "number": 39,
+      "question": "Is a 256-bit R equal to a 256-bit website password?",
+      "answer": "No. R has 256 random bits, but formatting limits the output space. Effective output security also depends on length, alphabet, policy and generator behavior. We do not claim entropy from zero observed collisions.",
+      "planned_page": 22
+    },
+    {
+      "number": 40,
+      "question": "Does logout securely erase every secret copy?",
+      "answer": "It clears the reachable application state used for the unlocked root. JavaScript garbage collection, library buffers, clipboard, swap and process remnants are not a verified secure-erasure guarantee.",
+      "planned_page": 22
+    },
+    {
+      "number": 41,
+      "question": "What languages and frameworks did we use?",
+      "answer": "Version 1 uses React and JavaScript with a Python FastAPI backend and SQLite. Rootkey uses React and TypeScript with Node/Express, browser cryptography, IndexedDB and backend SQLite. Rootkey is the improved app accompanying this deck.",
+      "planned_page": 23
+    },
+    {
+      "number": 42,
+      "question": "Where should I point in the code for the contribution?",
+      "answer": "Show App.signup, App.signin and App.reset in src/main.tsx. Then show passwordFor and wrapping functions in src/crypto.ts. App.reset preserves recovered R while passwordFor derives outputs from R and account inputs.",
+      "planned_page": 23
+    },
+    {
+      "number": 43,
+      "question": "Why not claim TOTP alone unlocks Rootkey?",
+      "answer": "Normal primary unlock requires MP and usable browser device material. TOTP is an additional application check when enabled. Its successful six-digit code is not enough to construct the primary encryption key.",
+      "planned_page": 23
+    },
+    {
+      "number": 44,
+      "question": "What do the 12 passing checks establish?",
+      "answer": "They are retained focused lifecycle/UI checks, including root-preserving recovery and old/new-MP behavior in an isolated demo. They are not twelve independent suites, proof of complete security, or a substitute for broader threat evaluation.",
+      "planned_page": 23
+    },
+    {
+      "number": 45,
+      "question": "Which tests exposed limitations rather than passing?",
+      "answer": "The separate 30-outcome TOTP evaluation records three failed security expectations: accepted code reuse, unauthenticated status access, and unauthenticated replacement of pending enrollment. A successful experiment run does not make those security findings disappear.",
+      "planned_page": 23
+    },
+    {
+      "number": 46,
+      "question": "Is Rootkey always faster than Version 1?",
+      "answer": "No. A retained one-password session favored V1; repeated sessions favored Rootkey because one unlock amortizes its expensive KDF. Runtime differences, production parallelism values and excluded UI/network work limit generalization.",
+      "planned_page": 23
+    },
+    {
+      "number": 47,
+      "question": "What proves recovery preserved existing outputs?",
+      "answer": "The retained supplement compares root equality and exact outputs across reset: 20 of 20 site passwords were preserved, the old MP failed current unlock and the new MP succeeded. State the sample and scope with that result.",
+      "planned_page": 23
+    },
+    {
+      "number": 48,
+      "question": "What does zero observed collisions prove?",
+      "answer": "It reports only the sampled outputs within tested policy/length groups. It does not prove collisions impossible, establish ideal uniformity, or measure entropy. Shared roots and repeated account settings also affect sample independence.",
+      "planned_page": 23
+    },
+    {
+      "number": 49,
+      "question": "Does replacing the wrapper invalidate a stolen old backup?",
+      "answer": "No. It changes current primary protection. An attacker retaining the old ciphertext and usable old device material still has an independent old snapshot. Our old-MP rejection claim concerns the new current wrapper.",
+      "planned_page": 24
+    },
+    {
+      "number": 50,
+      "question": "Can changing the website username break regeneration?",
+      "answer": "Yes. Username directly participates in Rootkey derivation. Domain, salt and policy can also affect outputs. The current code does not use an immutable AccountID-plus-Revision design to isolate those edits.",
+      "planned_page": 24
+    },
+    {
+      "number": 51,
+      "question": "Does Change and Save rotate the current Rootkey site salt?",
+      "answer": "No. App.save retains prior.salt for an existing entry. Unchanged settings reproduce the old output. The slide\u2019s fresh-salt rotation is an intended workflow, so we identify the gap rather than claiming it was implemented.",
+      "planned_page": 24
+    },
+    {
+      "number": 52,
+      "question": "Can the application change a real website password automatically?",
+      "answer": "No. It generates a candidate; the user must complete the website\u2019s own update procedure. Rotation should preserve a recoverable prior state until that external update is confirmed, which current workflows do not fully implement.",
+      "planned_page": 24
+    },
+    {
+      "number": 53,
+      "question": "Why can localhost and 127.0.0.1 show different vaults?",
+      "answer": "Browser storage is scoped to origin and profile. Hostname and port changes can select a different IndexedDB store even on the same laptop. The backend registration may still exist, causing an email-exists but vault-missing situation.",
+      "planned_page": 24
+    },
+    {
+      "number": 54,
+      "question": "What would you improve before public deployment?",
+      "answer": "Add authenticated ownership and session controls, prevent TOTP replay, separate server-key management, define backups and site rotation, encrypt metadata, fix preview/save consistency, use reviewed transport/deployment controls, and perform broader evaluation.",
+      "planned_page": 24
+    },
+    {
+      "number": 55,
+      "question": "How would you design a fairer performance experiment?",
+      "answer": "Separate unlock from generation, measure whole sessions directly, align runtimes and KDF parameters where possible, retain raw repetitions, report variability and excluded work, test more devices, and avoid treating latency as a security score.",
+      "planned_page": 24
+    },
+    {
+      "number": 56,
+      "question": "How should we answer a question about a feature we did not implement?",
+      "answer": "State the current behavior, point to the relevant function, explain the limitation and describe the proposed change as future work. If a result is unknown, say it has not been measured rather than inventing a number.",
+      "planned_page": 24
+    }
+  ],
+  "figures": [
+    "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\paper-workflow.png",
+    "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\setup-login.png",
+    "C:\\Users\\mohan sai praneeth\\Downloads\\rootkey-manager-project-2026-10-23\\report\\assets\\diagrams\\recovery-generation.png"
+  ],
+  "source_deck": "C:\\Users\\mohan sai praneeth\\Downloads\\ICS_Password_Manager_Final_7_Slides_Updated.pptx",
+  "source_deck_sha256": "612295798ef849694e3a60f6d8e52f55c544c11d37068abf45dd0ff9511cb3ea"
+}

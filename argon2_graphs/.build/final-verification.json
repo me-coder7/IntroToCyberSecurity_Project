@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "all_six_pdf_pages_visually_inspected": true,
+  "pdf_page_count": 6,
+  "png_dimensions": [
+    3200,
+    1800
+  ],
+  "raw_observations_validated": 780,
+  "summary_groups_validated": 26,
+  "data_measurement_date_ist": "24 Oct 2026",
+  "new_benchmark_run": false,
+  "application_files_modified": false,
+  "files": [
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\01_combined_parameter_comparison.png",
+      "bytes": 289212,
+      "sha256": "0aa82a8a6c463de2ee2a6887a0a8cdbb365a7c704eba1e7fdf0d6783701bb258"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\02_original_version_parameters.png",
+      "bytes": 285208,
+      "sha256": "c545115562532b9efeedeb0de69c3e794f0780cd9c9749eb99c1086de4bac08a"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\03_improved_rootkey_parameters.png",
+      "bytes": 287155,
+      "sha256": "a934cebf211e7a229e8d99bf203047103cf63a954a177989cd09d0e786851204"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\04_memory_comparison.png",
+      "bytes": 225546,
+      "sha256": "388a96e311b03c975c6f4106ef95ff3b5a660c592f2fe6ac482275da4e9294fa"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\05_time_count_comparison.png",
+      "bytes": 217184,
+      "sha256": "4d4df1dea74a42d29508c2a82ffb819e167e5c06de1571df6bb4d3df0217fb4f"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\06_parallelism_comparison.png",
+      "bytes": 204625,
+      "sha256": "d81377ecd064bd44fca49555d87ba30209d9dd6b5fe2c9af5cebc3ac0d95abec"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\output\\Argon2_Parameter_Graphs.pdf",
+      "bytes": 51271,
+      "sha256": "6babdc6515ab7303813d5ee593469da29df0165bbd6295fbf7d27ff6289f82a4"
+    },
+    {
+      "path": "C:\\Users\\mohan sai praneeth\\Desktop\\ICS_Project\\argon2_graphs\\Argon2_Parameter_Graphs_Share.zip",
+      "bytes": 1453376,
+      "sha256": "2bcc9a69f107dc4bda41a6bf8d0f018329e3b80499b03ad2988107d3a66852c3"
+    }
+  ]
+}

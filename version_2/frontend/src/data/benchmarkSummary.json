@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261022T185703_057881Z",
+  "completed": "2026-10-22T19:00:35.345095+00:00",
+  "measured": 720,
+  "warmup": 72,
+  "notebooks": 3,
+  "figures": [
+    "argon2_memory_vs_latency.png",
+    "argon2_timecost_vs_latency.png",
+    "argon2_parallelism_vs_latency.png",
+    "v1_v2_operation_latency.png",
+    "session_password_count_vs_total_time.png"
+  ],
+  "scope": "Recorded compute-only measurements; excludes human, network, biometric and SMS delivery latency."
+}

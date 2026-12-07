@@ -1,0 +1,13 @@
+Actual Version 1 database schema (read-only inspection; no row values)
+
+users:
+  id
+  mobile_number
+  created_at
+website_accounts:
+  id
+  owner_user_id
+  website_user_id
+  domain
+  salt
+  password_length
